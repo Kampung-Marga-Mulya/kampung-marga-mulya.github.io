@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-11-29T05:32+09:00",
+ "diperiksa": "2026-11-29T16:56+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -115,12 +115,12 @@
    "kanal": "aliftananda_",
    "keterangan": "Mancing mania Semangga 2 dan sekitarnya, merapat! @fm.fishing_ hadir buat kebutuhan mancing kalian 📍 Semangga 2, Kampung Marga Mulya (seberang Koperasi Merah Putih) juga tersedia jasa titip Agnia",
    "tanggal": "2026-06-30",
-   "suka": 173,
+   "suka": 174,
    "rasio": "9:16",
    "ditemukan": "2026-11-06",
    "rasio_sampul": 0.562,
    "sampul": "assets/img/video/instagram-DaO5UM3RBsF.jpg",
-   "skor": 9.504
+   "skor": 9.506
   },
   {
    "platform": "facebook",
@@ -133,6 +133,23 @@
    "rasio_sampul": 0.563,
    "sampul": "assets/img/video/facebook-1021361486911765.jpg",
    "skor": 8.897
+  },
+  {
+   "platform": "youtube",
+   "id": "29_kk5DTN40",
+   "url": "https://www.youtube.com/watch?v=29_kk5DTN40",
+   "judul": "TERNYATA RAJIN BERTANI JUGA BETERNAK‼️ WARGA LOKAL KAMPUNG MARGA MULYA EKS TRANSMIGRASI SEMANGGA 2",
+   "kanal": "Leksono Japa",
+   "keterangan": "Ternyata rajin bertani juga berternak warga lokal yang tinggal di lokasi Transmigrasi Semangga 2 Kampung Marga mulya Kabupaten Merauke https://youtu.be/mhaXa6bXPiQ https://youtu.be/7iHJbRP1_Yo https://youtu.be/GdmMyYSafi4 https://youtu.be/W3QoUvh9hsE #transmigrasi #transmigrasinasional #kampungtransmigrasi #kampung #kampunghalaman #leksonojapa #desa #desaku #desadiindonesia #petani #petanipadi #pe",
+   "tanggal": "2025-04-19",
+   "tanggal_kira": true,
+   "tayang": 2984,
+   "durasi": 1102,
+   "rasio": "16:9",
+   "ditemukan": "2026-11-26",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-29_kk5DTN40.jpg",
+   "skor": 8.839
   },
   {
    "platform": "facebook",
@@ -207,22 +224,6 @@
   },
   {
    "platform": "youtube",
-   "id": "29_kk5DTN40",
-   "url": "https://www.youtube.com/watch?v=29_kk5DTN40",
-   "judul": "TERNYATA RAJIN BERTANI JUGA BETERNAK‼️ WARGA LOKAL KAMPUNG MARGA MULYA EKS TRANSMIGRASI SEMANGGA 2",
-   "kanal": "Leksono Japa",
-   "tanggal": "2025-11-29",
-   "tanggal_kira": true,
-   "tayang": 2984,
-   "durasi": 1102,
-   "rasio": "16:9",
-   "ditemukan": "2026-11-26",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-29_kk5DTN40.jpg",
-   "skor": 6.96
-  },
-  {
-   "platform": "youtube",
    "id": "g-zeq2Pwx9o",
    "url": "https://www.youtube.com/watch?v=g-zeq2Pwx9o",
    "judul": "TERNYATA MASIH MENUMPANG‼️WARGA KAMPUNG MARGA MULYA EKS TRANSMIGRASI SEMANGGA 2 MERAUKE",
@@ -245,7 +246,7 @@
    "kanal": "Leksono Japa",
    "tanggal": "2025-11-29",
    "tanggal_kira": true,
-   "tayang": 2297,
+   "tayang": 2298,
    "durasi": 933,
    "rasio": "16:9",
    "ditemukan": "2026-11-04",
@@ -334,18 +335,6 @@
   },
   {
    "platform": "youtube",
-   "id": "GstSi_HcxI4",
-   "url": "https://www.youtube.com/watch?v=GstSi_HcxI4",
-   "judul": "4 Unit Kubah Menuju Masjid Yayasan “Nurul Huda” Marga Mulya, Merauke #kubahindonesia#shorts",
-   "kanal": "GunturKubahID",
-   "rasio": "9:16",
-   "ditemukan": "2026-11-04",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-GstSi_HcxI4.jpg",
-   "skor": 6.397
-  },
-  {
-   "platform": "youtube",
    "id": "kfqEWqrPOLc",
    "url": "https://www.youtube.com/watch?v=kfqEWqrPOLc",
    "judul": "KREASI TARI JARANAN KRIDA BUDAYA MARGA MULYA MERAUKE",
@@ -354,6 +343,18 @@
    "ditemukan": "2026-11-04",
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-kfqEWqrPOLc.jpg",
+   "skor": 6.397
+  },
+  {
+   "platform": "youtube",
+   "id": "GstSi_HcxI4",
+   "url": "https://www.youtube.com/watch?v=GstSi_HcxI4",
+   "judul": "4 Unit Kubah Menuju Masjid Yayasan “Nurul Huda” Marga Mulya, Merauke #kubahindonesia#shorts",
+   "kanal": "GunturKubahID",
+   "rasio": "9:16",
+   "ditemukan": "2026-11-04",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-GstSi_HcxI4.jpg",
    "skor": 6.397
   },
   {
@@ -546,6 +547,22 @@
   },
   {
    "platform": "youtube",
+   "id": "LUCH4yWc_cw",
+   "url": "https://www.youtube.com/watch?v=LUCH4yWc_cw",
+   "judul": "TPQ Al Ittihad marga mulya merauke papua",
+   "kanal": "BUNDA RAHMA",
+   "tanggal": "2021-11-30",
+   "tanggal_kira": true,
+   "tayang": 256,
+   "durasi": 151,
+   "rasio": "16:9",
+   "ditemukan": "2026-11-29",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-LUCH4yWc_cw.jpg",
+   "skor": 6.107
+  },
+  {
+   "platform": "youtube",
    "id": "m7Zz3j95XTY",
    "url": "https://www.youtube.com/watch?v=m7Zz3j95XTY",
    "judul": "pacuan kuda memperingati hari kemerdekaan HUT ke 78,Kampung MARGA MULYA SEMANGGA DUA.",
@@ -562,6 +579,22 @@
   },
   {
    "platform": "youtube",
+   "id": "XRGqKjXkVmo",
+   "url": "https://www.youtube.com/watch?v=XRGqKjXkVmo",
+   "judul": "Prakerin SMK Pertanian Kuler Di kamp. Marga Mulya - Merauke.",
+   "kanal": "Petani Milenial Merauke",
+   "tanggal": "2019-12-01",
+   "tanggal_kira": true,
+   "tayang": 110,
+   "durasi": 203,
+   "rasio": "16:9",
+   "ditemukan": "2026-11-29",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-XRGqKjXkVmo.jpg",
+   "skor": 5.864
+  },
+  {
+   "platform": "youtube",
    "id": "XJ42WnKHTtI",
    "url": "https://www.youtube.com/watch?v=XJ42WnKHTtI",
    "judul": "Pembaruan saluran air marga mulya semangga dua",
@@ -575,38 +608,6 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-XJ42WnKHTtI.jpg",
    "skor": 5.818
-  },
-  {
-   "platform": "youtube",
-   "id": "B_BAq4rco-g",
-   "url": "https://www.youtube.com/watch?v=B_BAq4rco-g",
-   "judul": "Acara penutupan KKP Yaleka Maro Merauke angkatan XVII di Kampung Marga Mulya...",
-   "kanal": "Unarapal Chanel",
-   "tanggal": "2025-11-29",
-   "tanggal_kira": true,
-   "tayang": 48,
-   "durasi": 203,
-   "rasio": "16:9",
-   "ditemukan": "2026-11-29",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-B_BAq4rco-g.jpg",
-   "skor": 5.77
-  },
-  {
-   "platform": "youtube",
-   "id": "Rr33aaAKEFA",
-   "url": "https://www.youtube.com/watch?v=Rr33aaAKEFA",
-   "judul": "Acara Rama Tama Warga Kampung Marga Mulya Semangga Dua Provinsi Papua Selatan",
-   "kanal": "Sobat HT",
-   "tanggal": "2023-11-30",
-   "tanggal_kira": true,
-   "tayang": 74,
-   "durasi": 314,
-   "rasio": "16:9",
-   "ditemukan": "2026-11-29",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-Rr33aaAKEFA.jpg",
-   "skor": 5.75
   }
  ]
 }
