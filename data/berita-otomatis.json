@@ -1,5 +1,5 @@
 {
-  "diperiksa": "2026-11-29",
+  "diperiksa": "2026-11-30",
   "berita": [
     {
       "tanggal": "2026-11-10",
@@ -236,6 +236,17 @@
     }
   ],
   "terkait": [
+    {
+      "tanggal": "2026-11-29",
+      "sumber": "kumparan",
+      "judul": "Amran Bicara soal Haji Isam hingga Cetak Sawah di Merauke",
+      "ringkas": "Menteri Pertanian, Andi Amran Sulaiman, kembali buka suara mengenai hubungannya dengan pengusaha Haji Isam yang belakangan menjadi sorotan publik. #bisnisupdate #update…",
+      "url": "https://kumparan.com/kumparanbisnis/amran-bicara-soal-haji-isam-hingga-cetak-sawah-di-merauke-28fUq5vXpgF",
+      "cover": "https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_640,h_336/g_south,l_og_kumparan_zscykb/co_rgb:ffffff,g_south_west,l_text:Heebo_20_bold:Konten%20Redaksi%20kumparan%0DkumparanBISNIS,x_140,y_26/v1634025439/01jbr0gc8x1drp95v26thcqah8.jpg",
+      "otomatis": true,
+      "kategori": "Pertanian Merauke",
+      "ditemukan": "2026-11-30"
+    },
     {
       "tanggal": "2026-11-25",
       "sumber": "Tribunnews",
@@ -488,17 +499,6 @@
       "otomatis": true,
       "kategori": "Kampung Merauke",
       "ditemukan": "2026-11-11"
-    },
-    {
-      "tanggal": "2026-11-10",
-      "sumber": "delikasia.com",
-      "judul": "Hilirisasi Sagu Merauke: Cara TEP IPB Wujudkan Asta Cita Pangan Presiden Prabowo - DelikAsia.com - Tajam - Tegas - Profesional",
-      "ringkas": "Merauke, (Delik Asia) | Sagu di Merauke bukan hanya pangan lokal, tetapi juga memiliki potensi ekonomi besar. Satu tumang sagu, olahan sagu yang dibungkus daun sagu, di…",
-      "url": "https://www.delikasia.com/kementerian/hilirisasi-sagu-merauke-cara-tep-ipb-wujudkan-asta-cita-pangan-presiden-prabowo",
-      "cover": "https://www.delikasia.com/wp-content/uploads/2026/11/IMG-20261110-WA0011.jpg",
-      "otomatis": true,
-      "kategori": "Pertanian Merauke",
-      "ditemukan": "2026-11-15"
     }
   ]
 }
