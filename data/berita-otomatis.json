@@ -237,6 +237,17 @@
   ],
   "terkait": [
     {
+      "tanggal": "2026-11-30",
+      "sumber": "CNBC Indonesia",
+      "judul": "Prabowo Senang Nilai Tukar Petani Naik Terus, Tertinggi Sejak Kapan?",
+      "ringkas": "Data Badan Pusat Statistik (BPS) melesat hingga 132,6 pada Oktober 2026.",
+      "url": "https://www.cnbcindonesia.com/research/20261130120558-128-789682/prabowo-senang-nilai-tukar-petani-naik-terus-tertinggi-sejak-kapan",
+      "cover": "https://awsimages.detik.net.id/visual/2025/03/18/presiden-prabowo-subianto-berkunjung-ke-desa-wanam-kabupaten-merauke-provinsi-papua-selatan-minggu-3112024-1742282247632_169.jpeg?w=650&q=90",
+      "otomatis": true,
+      "kategori": "Pertanian Merauke",
+      "ditemukan": "2026-11-30"
+    },
+    {
       "tanggal": "2026-11-29",
       "sumber": "kumparan",
       "judul": "Amran Bicara soal Haji Isam hingga Cetak Sawah di Merauke",
@@ -488,17 +499,6 @@
       "otomatis": true,
       "kategori": "Pertanian Merauke",
       "ditemukan": "2026-11-24"
-    },
-    {
-      "tanggal": "2026-11-10",
-      "sumber": "Market Bisnis.com",
-      "judul": "TEP IPB Dorong Hilirisasi Sagu Merauke, Harga Jual Tembus Rp20.000 per Kilogram",
-      "ringkas": "TEP IPB bantu hilirisasi sagu di Merauke, tingkatkan nilai jual hingga Rp20.000/kg, dorong ekonomi lokal lewat pelatihan dan business matching.",
-      "url": "https://market.bisnis.com/read/20261111/94/2020313/tep-ipb-dorong-hilirisasi-sagu-merauke-harga-jual-tembus-rp20000-per-kilogram",
-      "cover": "https://www.bing.com/th?id=ONUT.QHAjSNnXRT9j9WHXZeyCjw&pid=News&w=640&h=360&c=14",
-      "otomatis": true,
-      "kategori": "Kampung Merauke",
-      "ditemukan": "2026-11-11"
     }
   ]
 }
