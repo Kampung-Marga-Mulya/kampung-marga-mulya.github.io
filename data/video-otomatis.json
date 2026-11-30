@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-11-30T05:53+09:00",
+ "diperiksa": "2026-11-30T17:58+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -318,19 +318,15 @@
   },
   {
    "platform": "youtube",
-   "id": "6k3LJ-dfkyI",
-   "url": "https://www.youtube.com/watch?v=6k3LJ-dfkyI",
-   "judul": "HABIS UNTUK SEWA ALAT‼️PETANI PADI KAMPUNG MARGAMULYA EKS TRANSMIGRASI SEMANGGA 2 KABUPATEN MERAUKE",
-   "kanal": "Leksono Japa",
-   "tanggal": "2025-11-30",
-   "tanggal_kira": true,
-   "tayang": 580,
-   "durasi": 1193,
-   "rasio": "16:9",
-   "ditemukan": "2026-11-29",
+   "id": "kfqEWqrPOLc",
+   "url": "https://www.youtube.com/watch?v=kfqEWqrPOLc",
+   "judul": "KREASI TARI JARANAN KRIDA BUDAYA MARGA MULYA MERAUKE",
+   "kanal": "MERAUKE MIX CHANNEL",
+   "rasio": "9:16",
+   "ditemukan": "2026-11-04",
    "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-6k3LJ-dfkyI.jpg",
-   "skor": 6.486
+   "sampul": "assets/img/video/youtube-kfqEWqrPOLc.jpg",
+   "skor": 6.381
   },
   {
    "platform": "youtube",
@@ -342,18 +338,6 @@
    "ditemukan": "2026-11-04",
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-GstSi_HcxI4.jpg",
-   "skor": 6.381
-  },
-  {
-   "platform": "youtube",
-   "id": "kfqEWqrPOLc",
-   "url": "https://www.youtube.com/watch?v=kfqEWqrPOLc",
-   "judul": "KREASI TARI JARANAN KRIDA BUDAYA MARGA MULYA MERAUKE",
-   "kanal": "MERAUKE MIX CHANNEL",
-   "rasio": "9:16",
-   "ditemukan": "2026-11-04",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-kfqEWqrPOLc.jpg",
    "skor": 6.381
   },
   {
@@ -546,22 +530,6 @@
   },
   {
    "platform": "youtube",
-   "id": "HrxJHBLGFEU",
-   "url": "https://www.youtube.com/watch?v=HrxJHBLGFEU",
-   "judul": "KARNAVAL SEMANGGA 2 MARGA MULYA, Dalam Rangka HUT RI KE 79 Tahun, MERAUKE 15 AGUSTUS 2024...",
-   "kanal": "TUKANG PHOTO ART",
-   "tanggal": "2024-11-30",
-   "tanggal_kira": true,
-   "tayang": 280,
-   "durasi": 773,
-   "rasio": "16:9",
-   "ditemukan": "2026-11-25",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-HrxJHBLGFEU.jpg",
-   "skor": 6.139
-  },
-  {
-   "platform": "youtube",
    "id": "m7Zz3j95XTY",
    "url": "https://www.youtube.com/watch?v=m7Zz3j95XTY",
    "judul": "pacuan kuda memperingati hari kemerdekaan HUT ke 78,Kampung MARGA MULYA SEMANGGA DUA.",
@@ -575,6 +543,22 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-m7Zz3j95XTY.jpg",
    "skor": 5.987
+  },
+  {
+   "platform": "youtube",
+   "id": "XRGqKjXkVmo",
+   "url": "https://www.youtube.com/watch?v=XRGqKjXkVmo",
+   "judul": "Prakerin SMK Pertanian Kuler Di kamp. Marga Mulya - Merauke.",
+   "kanal": "Petani Milenial Merauke",
+   "tanggal": "2019-12-02",
+   "tanggal_kira": true,
+   "tayang": 110,
+   "durasi": 203,
+   "rasio": "16:9",
+   "ditemukan": "2026-11-30",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-XRGqKjXkVmo.jpg",
+   "skor": 5.864
   },
   {
    "platform": "youtube",
@@ -607,6 +591,22 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-B_BAq4rco-g.jpg",
    "skor": 5.77
+  },
+  {
+   "platform": "youtube",
+   "id": "T8GhVE0_MsU",
+   "url": "https://www.youtube.com/watch?v=T8GhVE0_MsU",
+   "judul": "upacara Bendera HUT RI KE 79,KAMPUNG MARGA MULYA MERAUKE PAPUA SELATAN",
+   "kanal": "Mas Blenk Makarena",
+   "tanggal": "2024-11-30",
+   "tanggal_kira": true,
+   "tayang": 77,
+   "durasi": 247,
+   "rasio": "16:9",
+   "ditemukan": "2026-11-30",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-T8GhVE0_MsU.jpg",
+   "skor": 5.768
   }
  ]
 }
