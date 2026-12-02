@@ -1,5 +1,5 @@
 {
-  "diperiksa": "2026-12-01",
+  "diperiksa": "2026-12-02",
   "berita": [
     {
       "tanggal": "2026-11-10",
@@ -236,6 +236,17 @@
     }
   ],
   "terkait": [
+    {
+      "tanggal": "2026-12-01",
+      "sumber": "ANTARA",
+      "judul": "IPB targetkan Kawasan Transmigrasi Salor jadi sentra benih padi unggul",
+      "ringkas": "IPB University menargetkan pengembangan sentra benih padi unggul mandiri di Kawasan Transmigrasi Salor, Kabupaten Merauke, Papua Selatan, melalui pengujian ...",
+      "url": "https://www.antaranews.com/berita/5891647/ipb-targetkan-kawasan-transmigrasi-salor-jadi-sentra-benih-padi-unggul",
+      "cover": "https://img.antaranews.com/cache/1200x800/2026/12/01/1000234364.jpg",
+      "otomatis": true,
+      "kategori": "Transmigrasi",
+      "ditemukan": "2026-12-02"
+    },
     {
       "tanggal": "2026-11-30",
       "sumber": "CNBC Indonesia",
@@ -488,17 +499,6 @@
       "otomatis": true,
       "kategori": "Pertanian Merauke",
       "ditemukan": "2026-11-15"
-    },
-    {
-      "tanggal": "2026-11-11",
-      "sumber": "IDN Times",
-      "judul": "Kemandirian Pangan, Tim Ekspedisi Patriot IPB Kembangkan Sagu Merauke",
-      "ringkas": "Kemandirian Pangan, Tim Ekspedisi Patriot IPB Kembangkan Sagu Merauke",
-      "url": "https://www.idntimes.com/news/indonesia/kemandirian-pangan-tim-ekspedisi-patriot-ipb-kembangkan-sagu-merauke-00-jkxzp-hgn7w9",
-      "cover": "https://image.idn.media/post/20261111/img-20261111-wa0004_9003f16c-989b-4d24-991a-f2e0af21bc50.jpg",
-      "otomatis": true,
-      "kategori": "Pertanian Merauke",
-      "ditemukan": "2026-11-24"
     }
   ]
 }
