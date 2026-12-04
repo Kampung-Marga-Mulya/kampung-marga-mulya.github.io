@@ -1,5 +1,5 @@
 {
-  "diperiksa": "2026-12-03",
+  "diperiksa": "2026-12-04",
   "berita": [
     {
       "tanggal": "2026-11-10",
@@ -236,6 +236,17 @@
     }
   ],
   "terkait": [
+    {
+      "tanggal": "2026-12-03",
+      "sumber": "ANTARA",
+      "judul": "Kementan perkuat biosekuriti cegah penyebaran ASF di Papua Selatan",
+      "ringkas": "Kementerian Pertanian (Kementan) memperkuat pengendalian African Swine Fever (ASF) atau demam babi Afrika di Papua Selatan melalui investigasi, pemeriksaan ...",
+      "url": "https://www.antaranews.com/berita/5896195/kementan-perkuat-biosekuriti-cegah-penyebaran-asf-di-papua-selatan",
+      "cover": "https://img.antaranews.com/cache/1200x800/2026/12/03/26250435-1805-4484-A4B0-CCE32B1389BC.jpeg",
+      "otomatis": true,
+      "kategori": "Pertanian Merauke",
+      "ditemukan": "2026-12-04"
+    },
     {
       "tanggal": "2026-12-01",
       "sumber": "ANTARA",
@@ -485,17 +496,6 @@
       "ringkas": "Pemerintah Provinsi Papua dalam waktu dekat akan segera melakukan ekspor beras perdana sebanyak 70 ton ke negara tetangga Papua Nugini (PNG). Kepala Dinas Pertanian,…",
       "url": "https://papua.antaranews.com/berita/512447/pemprov-papua-segera-ekspor-70-ton-beras-ke-png",
       "cover": "https://cdn.antaranews.com/cache/1200x800/2018/07/sawah-baru-merauke.jpg",
-      "otomatis": true,
-      "kategori": "Pertanian Merauke",
-      "ditemukan": "2026-11-15"
-    },
-    {
-      "tanggal": "2026-11-11",
-      "sumber": "Jubi",
-      "judul": "Cetak Sawah Rakyat Merauke memakai areal enklave Taman Nasional Wasur",
-      "ringkas": "“Areal Cetak Sawah Rakyat di Kampung Sota dan Kampung Yanggandur berstatus enklave di dalam kawasan . Area Cetak Sawa Rakyat berbatas dengan kawasan Taman ...",
-      "url": "https://jubi.id/animha/2026/cetak-sawah-rakyat-merauke-memakai-areal-enklave-taman-nasional-wasur/",
-      "cover": "",
       "otomatis": true,
       "kategori": "Pertanian Merauke",
       "ditemukan": "2026-11-15"
