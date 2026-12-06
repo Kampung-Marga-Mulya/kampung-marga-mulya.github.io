@@ -1,5 +1,5 @@
 {
-  "diperiksa": "2026-12-06",
+  "diperiksa": "2026-12-07",
   "berita": [
     {
       "tanggal": "2026-11-10",
@@ -236,6 +236,17 @@
     }
   ],
   "terkait": [
+    {
+      "tanggal": "2026-12-07",
+      "sumber": "ANTARA",
+      "judul": "Kementrans catat pembangunan jembatan transmigrasi capai 92,32 persen",
+      "ringkas": "Kementerian Transmigrasi (Kementrans) mencatat realisasi pembangunan dan rehabilitasi jembatan di kawasan transmigrasi mencapai 259,9 meter atau 92,32 persen ...",
+      "url": "https://www.antaranews.com/berita/5902803/kementrans-catat-pembangunan-jembatan-transmigrasi-capai-9232-persen",
+      "cover": "https://cdn.antaranews.com/cache/1200x800/2026/12/06/1000242832.jpg",
+      "otomatis": true,
+      "kategori": "Transmigrasi",
+      "ditemukan": "2026-12-07"
+    },
     {
       "tanggal": "2026-12-03",
       "sumber": "ANTARA",
@@ -487,17 +498,6 @@
       "cover": "https://cdn-jjmn.jawapos.com/images/6/2026/11/12/kajari-merauke-paris-manalu-saat-berkolaborasi-dengan-dinas-pemberdayaan-masyarakat-kampung-kabupaten-merauke-memberikan-materi-pencegahan-korupsi-bagi-para-kepala-kampung-di-kantor-bupati-merauke-kamis-12112026-ceposonlinecomsulo-k91ir.webp",
       "otomatis": true,
       "kategori": "Kampung Merauke",
-      "ditemukan": "2026-11-15"
-    },
-    {
-      "tanggal": "2026-11-11",
-      "sumber": "ANTARA",
-      "judul": "Pemprov Papua segera ekspor 70 ton beras ke PNG",
-      "ringkas": "Pemerintah Provinsi Papua dalam waktu dekat akan segera melakukan ekspor beras perdana sebanyak 70 ton ke negara tetangga Papua Nugini (PNG). Kepala Dinas Pertanian,…",
-      "url": "https://papua.antaranews.com/berita/512447/pemprov-papua-segera-ekspor-70-ton-beras-ke-png",
-      "cover": "https://cdn.antaranews.com/cache/1200x800/2018/07/sawah-baru-merauke.jpg",
-      "otomatis": true,
-      "kategori": "Pertanian Merauke",
       "ditemukan": "2026-11-15"
     }
   ]
