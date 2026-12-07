@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-07T05:54+09:00",
+ "diperiksa": "2026-12-07T17:54+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -330,22 +330,6 @@
   },
   {
    "platform": "youtube",
-   "id": "6k3LJ-dfkyI",
-   "url": "https://www.youtube.com/watch?v=6k3LJ-dfkyI",
-   "judul": "HABIS UNTUK SEWA ALAT‼️PETANI PADI KAMPUNG MARGAMULYA EKS TRANSMIGRASI SEMANGGA 2 KABUPATEN MERAUKE",
-   "kanal": "Leksono Japa",
-   "tanggal": "2025-12-07",
-   "tanggal_kira": true,
-   "tayang": 580,
-   "durasi": 1193,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-07",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-6k3LJ-dfkyI.jpg",
-   "skor": 6.486
-  },
-  {
-   "platform": "youtube",
    "id": "639sPUOhe_k",
    "url": "https://www.youtube.com/watch?v=639sPUOhe_k",
    "judul": "marga mulya,semangga dua,merauke,papua",
@@ -454,6 +438,22 @@
   },
   {
    "platform": "youtube",
+   "id": "j6LGQ3EpiwM",
+   "url": "https://www.youtube.com/watch?v=j6LGQ3EpiwM",
+   "judul": "KARNAVAL SEMANGGA 2 MARGA MULYA, MERAUKE 15 AGUSTUS 2024",
+   "kanal": "zefan studio",
+   "tanggal": "2024-12-07",
+   "tanggal_kira": true,
+   "tayang": 310,
+   "durasi": 434,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-07",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-j6LGQ3EpiwM.jpg",
+   "skor": 6.169
+  },
+  {
+   "platform": "youtube",
    "id": "bDjz-3gVRMI",
    "url": "https://www.youtube.com/watch?v=bDjz-3gVRMI",
    "judul": "PENINJAUAN KDKMP OLEH ITJEN TNI DAN PT APN DI KAMPUNG MARGA MULYA MERAUKE",
@@ -502,6 +502,22 @@
   },
   {
    "platform": "youtube",
+   "id": "LUCH4yWc_cw",
+   "url": "https://www.youtube.com/watch?v=LUCH4yWc_cw",
+   "judul": "TPQ Al Ittihad marga mulya merauke papua",
+   "kanal": "BUNDA RAHMA",
+   "tanggal": "2021-12-08",
+   "tanggal_kira": true,
+   "tayang": 256,
+   "durasi": 151,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-07",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-LUCH4yWc_cw.jpg",
+   "skor": 6.107
+  },
+  {
+   "platform": "youtube",
    "id": "m7Zz3j95XTY",
    "url": "https://www.youtube.com/watch?v=m7Zz3j95XTY",
    "judul": "pacuan kuda memperingati hari kemerdekaan HUT ke 78,Kampung MARGA MULYA SEMANGGA DUA.",
@@ -528,6 +544,22 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-GstSi_HcxI4.jpg",
    "skor": 5.929
+  },
+  {
+   "platform": "youtube",
+   "id": "XRGqKjXkVmo",
+   "url": "https://www.youtube.com/watch?v=XRGqKjXkVmo",
+   "judul": "Prakerin SMK Pertanian Kuler Di kamp. Marga Mulya - Merauke.",
+   "kanal": "Petani Milenial Merauke",
+   "tanggal": "2019-12-09",
+   "tanggal_kira": true,
+   "tayang": 110,
+   "durasi": 203,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-07",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-XRGqKjXkVmo.jpg",
+   "skor": 5.864
   },
   {
    "platform": "youtube",
@@ -563,51 +595,19 @@
   },
   {
    "platform": "youtube",
-   "id": "Rr33aaAKEFA",
-   "url": "https://www.youtube.com/watch?v=Rr33aaAKEFA",
-   "judul": "Acara Rama Tama Warga Kampung Marga Mulya Semangga Dua Provinsi Papua Selatan",
-   "kanal": "Sobat HT",
-   "tanggal": "2023-12-08",
+   "id": "T8GhVE0_MsU",
+   "url": "https://www.youtube.com/watch?v=T8GhVE0_MsU",
+   "judul": "upacara Bendera HUT RI KE 79,KAMPUNG MARGA MULYA MERAUKE PAPUA SELATAN",
+   "kanal": "Mas Blenk Makarena",
+   "tanggal": "2024-12-07",
    "tanggal_kira": true,
-   "tayang": 74,
-   "durasi": 314,
+   "tayang": 77,
+   "durasi": 247,
    "rasio": "16:9",
    "ditemukan": "2026-12-07",
    "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-Rr33aaAKEFA.jpg",
-   "skor": 5.75
-  },
-  {
-   "platform": "youtube",
-   "id": "Ms7Q4Kj4SpY",
-   "url": "https://www.youtube.com/watch?v=Ms7Q4Kj4SpY",
-   "judul": "Pernikahan ✨Risdah ♥️ Alfian✨ Di Kampung Marga Mulya Merauke",
-   "kanal": "MW ANTARSUKHA",
-   "tanggal": "2025-12-07",
-   "tanggal_kira": true,
-   "tayang": 44,
-   "durasi": 432,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-07",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-Ms7Q4Kj4SpY.jpg",
-   "skor": 5.745
-  },
-  {
-   "platform": "youtube",
-   "id": "ZzWVl1Jv88A",
-   "url": "https://www.youtube.com/watch?v=ZzWVl1Jv88A",
-   "judul": "HIRUP LIMBAH KOTORAN AYAM, WARGA KAMPUNG MARGAMULYA PROTES",
-   "kanal": "KOMPASTV MERAUKE",
-   "tanggal": "2020-12-08",
-   "tanggal_kira": true,
-   "tayang": 1631,
-   "durasi": 231,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-07",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-ZzWVl1Jv88A.jpg",
-   "skor": 5.642
+   "sampul": "assets/img/video/youtube-T8GhVE0_MsU.jpg",
+   "skor": 5.768
   }
  ]
 }
