@@ -1,6 +1,28 @@
 {
-  "diperiksa": "2026-12-09",
+  "diperiksa": "2026-12-10",
   "berita": [
+    {
+      "tanggal": "2026-11-30",
+      "sumber": "RRI",
+      "judul": "Pemkot Lubuklinggau Proses Pemberhentian Sementara Dua ASN Tersangka Korupsi",
+      "ringkas": "Pemerintah Kota Lubuklinggau memastikan proses proses pemberhentian sementara dua Aparatur Sipil Negara (ASN) Kota Lubuklinggau terus berlanjut. Diketahui dua ASN…",
+      "url": "https://rri.co.id/palembang/hukum/hukum/2940678/pemkot-lubuklinggau-proses-pemberhentian-sementara-dua-asn-tersangka-korupsi",
+      "cover": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/palembang/thumbs/xl_file_6b0d1b71602626.26996830.webp",
+      "otomatis": true,
+      "kategori": "Marga Mulya",
+      "ditemukan": "2026-12-10"
+    },
+    {
+      "tanggal": "2026-11-26",
+      "sumber": "RRI",
+      "judul": "BPJamsostek-BTIIG Perluas Perlindungan Pekerja Rentan lewat Program Sertakan",
+      "ringkas": "Sebagai bentuk komitmen dalam memperluas cakupan perlindungan jaminan sosial ketenagakerjaan, BPJS Ketenagakerjaan rutin melaksanakan kegiatan Kunjungan Sosialisasi…",
+      "url": "https://rri.co.id/palu/regional/2927781/bpjamsostek-btiig-perluas-perlindungan-pekerja-rentan-lewat-program-sertakan",
+      "cover": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/palu/thumbs/xl_file_6b07c3849ddc45.47337443.webp",
+      "otomatis": true,
+      "kategori": "Marga Mulya",
+      "ditemukan": "2026-12-10"
+    },
     {
       "tanggal": "2026-11-10",
       "sumber": "ANTARA",
@@ -236,6 +258,17 @@
     }
   ],
   "terkait": [
+    {
+      "tanggal": "2026-12-09",
+      "sumber": "ANTARA",
+      "judul": "TEP UGM dampingi warga Merauke kembangkan 16 produk UMKM",
+      "ringkas": "Tim Ekspedisi Patriot (TEP) 14 Universitas Gadjah Mada (UGM) mendampingi enam kelompok warga di kawasan transmigrasi Muting, Kabupaten Merauke, Papua Selatan, ...",
+      "url": "https://www.antaranews.com/berita/5909267/tep-ugm-dampingi-warga-merauke-kembangkan-16-produk-umkm",
+      "cover": "https://cdn.antaranews.com/cache/1200x800/2026/12/09/1000244089.jpg",
+      "otomatis": true,
+      "kategori": "Transmigrasi",
+      "ditemukan": "2026-12-10"
+    },
     {
       "tanggal": "2026-12-07",
       "sumber": "ANTARA",
@@ -488,17 +521,6 @@
       "otomatis": true,
       "kategori": "Kampung Merauke",
       "ditemukan": "2026-11-22"
-    },
-    {
-      "tanggal": "2026-11-15",
-      "sumber": "Harian Terbit",
-      "judul": "WIKA Bangun Infrastruktur Irigasi di Wanam-Papua Selatan, Panen Perdana Berpotensi Capai 8,7 Ton per Hektare",
-      "ringkas": "WIKA mendukung panen perdana di kawasan Wanam, Kabupaten Merauke, Papua Selatan, melalui pembangunan infrastruktur pengendalian banjir ...",
-      "url": "https://www.harianterbit.com/ekonomi/27417907830/wika-bangun-infrastruktur-irigasi-di-wanam-papua-selatan-panen-perdana-berpotensi-capai-87-ton-per-hektare",
-      "cover": "https://www.bing.com/th?id=ONUT.DKv7ggQY9zgFKz5iukXR9w&pid=News&w=640&h=360&c=14",
-      "otomatis": true,
-      "kategori": "Pertanian Merauke",
-      "ditemukan": "2026-11-16"
     }
   ]
 }
