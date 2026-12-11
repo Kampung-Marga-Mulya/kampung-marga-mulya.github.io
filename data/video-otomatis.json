@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-11T08:31+09:00",
+ "diperiksa": "2026-12-12T00:45+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -15,7 +15,7 @@
    "ditemukan": "2026-11-06",
    "rasio_sampul": 1.778,
    "sampul": "assets/img/video/instagram-DdRFcGASMKK.jpg",
-   "skor": 11.149
+   "skor": 11.137
   },
   {
    "platform": "instagram",
@@ -30,7 +30,7 @@
    "ditemukan": "2026-11-08",
    "rasio_sampul": 1.778,
    "sampul": "assets/img/video/instagram-DfY7fmOB9Dn.jpg",
-   "skor": 10.545
+   "skor": 10.526
   },
   {
    "platform": "instagram",
@@ -45,7 +45,7 @@
    "ditemukan": "2026-11-10",
    "rasio_sampul": 0.562,
    "sampul": "assets/img/video/instagram-DcshGFOMPD-.jpg",
-   "skor": 10.419
+   "skor": 10.408
   },
   {
    "platform": "instagram",
@@ -60,7 +60,7 @@
    "ditemukan": "2026-11-07",
    "rasio_sampul": 1.0,
    "sampul": "assets/img/video/instagram-DdRC_44Ep9F.jpg",
-   "skor": 10.162
+   "skor": 10.15
   },
   {
    "platform": "instagram",
@@ -75,7 +75,7 @@
    "ditemukan": "2026-11-05",
    "rasio_sampul": 1.778,
    "sampul": "assets/img/video/instagram-DcsXgowSuJA.jpg",
-   "skor": 10.044
+   "skor": 10.033
   },
   {
    "platform": "instagram",
@@ -90,7 +90,7 @@
    "ditemukan": "2026-11-09",
    "rasio_sampul": 1.778,
    "sampul": "assets/img/video/instagram-DcsWLpoIV_j.jpg",
-   "skor": 9.707
+   "skor": 9.697
   },
   {
    "platform": "instagram",
@@ -100,7 +100,7 @@
    "kanal": "info_kejadian_merauke",
    "keterangan": "Seorang pria dari Kampung Marga Mulya, Distrik Semangga, Merauke, pulang dari hutan dengan babi di punggungnya dan kuda menyusul di belakang. Bukan sekadar berburu, ini tentang harga diri, kejantanan, dan hubungan yang dalam dengan alam. Di sini, menjadi laki-laki artinya tahu jalan pulang sambil membawa bukti perjuangan. #PapuaSelatan #Merauke #AnakKampung #TradisiPapua #HutanAdalahGuru #MargaMul",
    "tanggal": "2025-05-05",
-   "suka": 3498,
+   "suka": 3496,
    "rasio": "9:16",
    "ditemukan": "2026-11-06",
    "rasio_sampul": 0.562,
@@ -115,12 +115,12 @@
    "kanal": "aliftananda_",
    "keterangan": "Mancing mania Semangga 2 dan sekitarnya, merapat! @fm.fishing_ hadir buat kebutuhan mancing kalian 📍 Semangga 2, Kampung Marga Mulya (seberang Koperasi Merah Putih) juga tersedia jasa titip Agnia",
    "tanggal": "2026-06-30",
-   "suka": 176,
+   "suka": 177,
    "rasio": "9:16",
    "ditemukan": "2026-11-06",
    "rasio_sampul": 0.562,
    "sampul": "assets/img/video/instagram-DaO5UM3RBsF.jpg",
-   "skor": 9.429
+   "skor": 9.424
   },
   {
    "platform": "facebook",
@@ -132,7 +132,7 @@
    "ditemukan": "2026-11-04",
    "rasio_sampul": 0.563,
    "sampul": "assets/img/video/facebook-1021361486911765.jpg",
-   "skor": 8.716
+   "skor": 8.702
   },
   {
    "platform": "facebook",
@@ -144,7 +144,7 @@
    "ditemukan": "2026-11-15",
    "rasio_sampul": 0.563,
    "sampul": "assets/img/video/facebook-4170877719815068.jpg",
-   "skor": 8.381
+   "skor": 8.366
   },
   {
    "platform": "facebook",
@@ -157,7 +157,7 @@
    "ditemukan": "2026-11-09",
    "rasio_sampul": 0.549,
    "sampul": "assets/img/video/facebook-1097893822796117.jpg",
-   "skor": 8.29
+   "skor": 8.275
   },
   {
    "platform": "youtube",
@@ -165,7 +165,7 @@
    "url": "https://www.youtube.com/watch?v=ascjSfNf2UQ",
    "judul": "Begini kekompakan❗️Warga Exs Transmigrasi di kampung Marga Mulya Papua Selatan",
    "kanal": "STORY AMRY",
-   "tanggal": "2026-11-11",
+   "tanggal": "2026-11-12",
    "tanggal_kira": true,
    "tayang": 682,
    "durasi": 740,
@@ -181,7 +181,7 @@
    "url": "https://www.youtube.com/watch?v=FeS3BFihQts",
    "judul": "TNI AD WUJUDKAN AIR BERSIH DI RT 09 MARGA MULYA - MERAUKE",
    "kanal": "Kodim 1707 Merauke",
-   "tanggal": "2026-10-12",
+   "tanggal": "2026-10-13",
    "tanggal_kira": true,
    "tayang": 63,
    "durasi": 192,
@@ -203,7 +203,7 @@
    "ditemukan": "2026-11-06",
    "rasio_sampul": 0.562,
    "sampul": "assets/img/video/instagram-DdEgtLmCcJ8.jpg",
-   "skor": 7.382
+   "skor": 7.371
   },
   {
    "platform": "youtube",
@@ -211,7 +211,7 @@
    "url": "https://www.youtube.com/watch?v=29_kk5DTN40",
    "judul": "TERNYATA RAJIN BERTANI JUGA BETERNAK‼️ WARGA LOKAL KAMPUNG MARGA MULYA EKS TRANSMIGRASI SEMANGGA 2",
    "kanal": "Leksono Japa",
-   "tanggal": "2025-12-11",
+   "tanggal": "2025-12-12",
    "tanggal_kira": true,
    "tayang": 2985,
    "durasi": 1102,
@@ -227,7 +227,7 @@
    "url": "https://www.youtube.com/watch?v=g-zeq2Pwx9o",
    "judul": "TERNYATA MASIH MENUMPANG‼️WARGA KAMPUNG MARGA MULYA EKS TRANSMIGRASI SEMANGGA 2 MERAUKE",
    "kanal": "Leksono Japa",
-   "tanggal": "2025-12-11",
+   "tanggal": "2025-12-12",
    "tanggal_kira": true,
    "tayang": 2595,
    "durasi": 912,
@@ -243,7 +243,7 @@
    "url": "https://www.youtube.com/watch?v=x0s84dskmJM",
    "judul": "UPDATE TERBARU 2025‼️KAMPUNG MARGA MULYA EKS TRANSMIGRASI 1980an SEMANGGA 2 KABUPATEN MERAUKE",
    "kanal": "Leksono Japa",
-   "tanggal": "2025-12-11",
+   "tanggal": "2025-12-12",
    "tanggal_kira": true,
    "tayang": 2311,
    "durasi": 933,
@@ -263,7 +263,7 @@
    "ditemukan": "2026-12-11",
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-kfqEWqrPOLc.jpg",
-   "skor": 6.836
+   "skor": 6.817
   },
   {
    "platform": "youtube",
@@ -275,7 +275,7 @@
    "ditemukan": "2026-12-11",
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-xH1UZn6oYB4.jpg",
-   "skor": 6.836
+   "skor": 6.817
   },
   {
    "platform": "youtube",
@@ -283,7 +283,7 @@
    "url": "https://www.youtube.com/watch?v=r-VyRP2D5ms",
    "judul": "Hari SUMPAH PEMUDA,Perlombaan mancing didesa Margamulya, Merauke PAPUA Team Nekat Strike",
    "kanal": "Sadikin Tilong Fishing",
-   "tanggal": "2021-12-12",
+   "tanggal": "2021-12-13",
    "tanggal_kira": true,
    "tayang": 2281,
    "durasi": 663,
@@ -299,7 +299,7 @@
    "url": "https://www.youtube.com/watch?v=SyyhKW3Mygg",
    "judul": "Kepala Kampung Marga Mulya ZUBAIDAH ALFAKIR Khotbah IDUL FITRI 1442 H #idulfitrimargamulya#merauke",
    "kanal": "ASUMSI KAMPUNG",
-   "tanggal": "2021-12-12",
+   "tanggal": "2021-12-13",
    "tanggal_kira": true,
    "tayang": 335,
    "durasi": 1365,
@@ -322,7 +322,7 @@
    "ditemukan": "2026-11-06",
    "rasio_sampul": 1.0,
    "sampul": "assets/img/video/instagram-DeG3ucdDwgp.jpg",
-   "skor": 6.609
+   "skor": 6.595
   },
   {
    "platform": "youtube",
@@ -330,7 +330,7 @@
    "url": "https://www.youtube.com/watch?v=NYrnk265P5U",
    "judul": "SUASANA DI TAHUN 2024,KAMPUNG MARGA MULYA || EKS TRANSMIGRASI SEMANGGA 2 KABUPATEN MERAUKE",
    "kanal": "Leksono Japa",
-   "tanggal": "2024-12-11",
+   "tanggal": "2024-12-12",
    "tanggal_kira": true,
    "tayang": 1337,
    "durasi": 566,
@@ -346,7 +346,7 @@
    "url": "https://www.youtube.com/watch?v=639sPUOhe_k",
    "judul": "marga mulya,semangga dua,merauke,papua",
    "kanal": "EL Marhume",
-   "tanggal": "2021-12-12",
+   "tanggal": "2021-12-13",
    "tanggal_kira": true,
    "tayang": 645,
    "durasi": 388,
@@ -362,7 +362,7 @@
    "url": "https://www.youtube.com/watch?v=aIdTsQ0WN6k",
    "judul": "Penyulingan Serai Wangi Marga Mulya, Merauke - Papua",
    "kanal": "Juru Foto Keliling",
-   "tanggal": "2022-12-12",
+   "tanggal": "2022-12-13",
    "tanggal_kira": true,
    "tayang": 503,
    "durasi": 347,
@@ -378,7 +378,7 @@
    "url": "https://www.youtube.com/watch?v=r2r-c-g8NoQ",
    "judul": "Warga Kampung Marga Mulya Sudah Sangat Muak Dengan Bau Busuk Dari Kandang Ayam di Semangga 2",
    "kanal": "INFO KEJADIAN MERAUKE",
-   "tanggal": "2021-12-12",
+   "tanggal": "2021-12-13",
    "tanggal_kira": true,
    "tayang": 485,
    "durasi": 182,
@@ -394,7 +394,7 @@
    "url": "https://www.youtube.com/watch?v=-b_Jw1WIc0M",
    "judul": "Pengembangan potensi wisata kuliner di kampung Marga Mulya Distrik Semangga Merauke Papua",
    "kanal": "KASRI KASIR",
-   "tanggal": "2022-12-12",
+   "tanggal": "2022-12-13",
    "tanggal_kira": true,
    "tayang": 436,
    "durasi": 341,
@@ -410,7 +410,7 @@
    "url": "https://www.youtube.com/watch?v=SHFdYQuMhsw",
    "judul": "Karnaval HUT RI ke 79 Merauke || Semangga 2 kampung marga mulya",
    "kanal": "Andi Lala Official",
-   "tanggal": "2024-12-11",
+   "tanggal": "2024-12-12",
    "tanggal_kira": true,
    "tayang": 325,
    "durasi": 873,
@@ -426,7 +426,7 @@
    "url": "https://www.youtube.com/watch?v=aBW2UvI8KZo",
    "judul": "Masjid AL Amin marga mulya semangga dua merauke papua",
    "kanal": "EL Marhume",
-   "tanggal": "2021-12-12",
+   "tanggal": "2021-12-13",
    "tanggal_kira": true,
    "tayang": 329,
    "durasi": 196,
@@ -442,7 +442,7 @@
    "url": "https://www.youtube.com/watch?v=j6LGQ3EpiwM",
    "judul": "KARNAVAL SEMANGGA 2 MARGA MULYA, MERAUKE 15 AGUSTUS 2024",
    "kanal": "zefan studio",
-   "tanggal": "2024-12-11",
+   "tanggal": "2024-12-12",
    "tanggal_kira": true,
    "tayang": 310,
    "durasi": 434,
@@ -458,7 +458,7 @@
    "url": "https://www.youtube.com/watch?v=bDjz-3gVRMI",
    "judul": "PENINJAUAN KDKMP OLEH ITJEN TNI DAN PT APN DI KAMPUNG MARGA MULYA MERAUKE",
    "kanal": "Kodim 1707 Merauke",
-   "tanggal": "2026-05-15",
+   "tanggal": "2026-05-16",
    "tanggal_kira": true,
    "tayang": 51,
    "durasi": 110,
@@ -474,7 +474,7 @@
    "url": "https://www.youtube.com/watch?v=xwMXuWhAQ14",
    "judul": "KEMAJUAN PTDM 2021 PENGERING PADI UV DRYER DI KAMP MARGAMULYA, MERAUKE | UNIVERSITAS MUSAMUS",
    "kanal": "LPPM UNMUS",
-   "tanggal": "2021-12-12",
+   "tanggal": "2021-12-13",
    "tanggal_kira": true,
    "tayang": 298,
    "durasi": 177,
@@ -490,7 +490,7 @@
    "url": "https://www.youtube.com/watch?v=X9q_K35VCcY",
    "judul": "Marga mulya semangga dua merauke",
    "kanal": "EL Marhume",
-   "tanggal": "2021-12-12",
+   "tanggal": "2021-12-13",
    "tanggal_kira": true,
    "tayang": 292,
    "durasi": 48,
@@ -502,11 +502,27 @@
   },
   {
    "platform": "youtube",
+   "id": "DlUvHbFk2vs",
+   "url": "https://www.youtube.com/watch?v=DlUvHbFk2vs",
+   "judul": "HENGAR VLOG #3 - WARGA MARGA MULYA - MERAUKE",
+   "kanal": "Hendrikus Ngarbingan",
+   "tanggal": "2020-12-13",
+   "tanggal_kira": true,
+   "tayang": 289,
+   "durasi": 720,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-12",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-DlUvHbFk2vs.jpg",
+   "skor": 6.142
+  },
+  {
+   "platform": "youtube",
    "id": "HrxJHBLGFEU",
    "url": "https://www.youtube.com/watch?v=HrxJHBLGFEU",
    "judul": "KARNAVAL SEMANGGA 2 MARGA MULYA, Dalam Rangka HUT RI KE 79 Tahun, MERAUKE 15 AGUSTUS 2024...",
    "kanal": "TUKANG PHOTO ART",
-   "tanggal": "2024-12-11",
+   "tanggal": "2024-12-12",
    "tanggal_kira": true,
    "tayang": 281,
    "durasi": 773,
@@ -522,7 +538,7 @@
    "url": "https://www.youtube.com/watch?v=LUCH4yWc_cw",
    "judul": "TPQ Al Ittihad marga mulya merauke papua",
    "kanal": "BUNDA RAHMA",
-   "tanggal": "2021-12-12",
+   "tanggal": "2021-12-13",
    "tanggal_kira": true,
    "tayang": 256,
    "durasi": 151,
@@ -538,7 +554,7 @@
    "url": "https://www.youtube.com/watch?v=m7Zz3j95XTY",
    "judul": "pacuan kuda memperingati hari kemerdekaan HUT ke 78,Kampung MARGA MULYA SEMANGGA DUA.",
    "kanal": "Mas Blenk Makarena",
-   "tanggal": "2023-12-12",
+   "tanggal": "2023-12-13",
    "tanggal_kira": true,
    "tayang": 169,
    "durasi": 353,
@@ -559,7 +575,7 @@
    "ditemukan": "2026-11-04",
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-GstSi_HcxI4.jpg",
-   "skor": 5.882
+   "skor": 5.871
   },
   {
    "platform": "youtube",
@@ -567,7 +583,7 @@
    "url": "https://www.youtube.com/watch?v=XRGqKjXkVmo",
    "judul": "Prakerin SMK Pertanian Kuler Di kamp. Marga Mulya - Merauke.",
    "kanal": "Petani Milenial Merauke",
-   "tanggal": "2019-12-13",
+   "tanggal": "2019-12-14",
    "tanggal_kira": true,
    "tayang": 110,
    "durasi": 203,
@@ -583,7 +599,7 @@
    "url": "https://www.youtube.com/watch?v=XJ42WnKHTtI",
    "judul": "Pembaruan saluran air marga mulya semangga dua",
    "kanal": "EL Marhume",
-   "tanggal": "2021-12-12",
+   "tanggal": "2021-12-13",
    "tanggal_kira": true,
    "tayang": 94,
    "durasi": 123,
@@ -592,22 +608,6 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-XJ42WnKHTtI.jpg",
    "skor": 5.818
-  },
-  {
-   "platform": "youtube",
-   "id": "B_BAq4rco-g",
-   "url": "https://www.youtube.com/watch?v=B_BAq4rco-g",
-   "judul": "Acara penutupan KKP Yaleka Maro Merauke angkatan XVII di Kampung Marga Mulya...",
-   "kanal": "Unarapal Chanel",
-   "tanggal": "2025-12-11",
-   "tanggal_kira": true,
-   "tayang": 48,
-   "durasi": 203,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-03",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-B_BAq4rco-g.jpg",
-   "skor": 5.77
   }
  ]
 }
