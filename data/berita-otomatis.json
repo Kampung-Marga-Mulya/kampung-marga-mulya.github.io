@@ -1,5 +1,5 @@
 {
-  "diperiksa": "2026-12-10",
+  "diperiksa": "2026-12-11",
   "berita": [
     {
       "tanggal": "2026-11-30",
@@ -227,6 +227,17 @@
       "ditemukan": "2026-10-25"
     },
     {
+      "tanggal": "2022-01-19",
+      "sumber": "Papua Selatan Pos",
+      "judul": "Peringatan HUT ke-39 Kampuang Marga Mulya (3)",
+      "ringkas": "Simpan nama, email, dan situs web saya pada peramban ini untuk komentar saya berikutnya. Δ ...",
+      "url": "https://papuaselatanpos.com/peringatan-hut-ke-39-kampuang-marga-mulya-3/",
+      "cover": "https://papuaselatanpos.com/peringatan-hut-ke-39-kampuang-marga-mulya-3",
+      "otomatis": true,
+      "kategori": "Marga Mulya",
+      "ditemukan": "2026-12-11"
+    },
+    {
       "tanggal": "2022-01-08",
       "sumber": "Papua Selatan Pos",
       "judul": "Soal PT Harvest, Pemkam Marga Mulya Akan Minta Petunjuk Bupati",
@@ -268,6 +279,17 @@
       "otomatis": true,
       "kategori": "Transmigrasi",
       "ditemukan": "2026-12-10"
+    },
+    {
+      "tanggal": "2026-12-08",
+      "sumber": "Kompasiana",
+      "judul": "Kabar Baik, Petani Merauke Berhasil Panen 3 Kali Setahun",
+      "ringkas": "Melalui optimasi lahan, perbaikan irigasi, dan penyediaan sarana pertanian, pemerintah mendorong petani semakin produktif ...",
+      "url": "https://www.kompasiana.com/indahgayatri/6b17a80dc925c4407723ef1a/kabar-baik-petani-merauke-berhasil-panen-3-kali-setahun",
+      "cover": "https://www.bing.com/th?id=ONUT.6WCoe49SUlHhy_b_ZwAw4g&pid=News&w=640&h=360&c=14",
+      "otomatis": true,
+      "kategori": "Pertanian Merauke",
+      "ditemukan": "2026-12-11"
     },
     {
       "tanggal": "2026-12-07",
@@ -509,17 +531,6 @@
       "cover": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/merauke/thumbs/xl_1794785240229595_301152aedd_berita_merauke.webp",
       "otomatis": true,
       "kategori": "Pertanian Merauke",
-      "ditemukan": "2026-11-22"
-    },
-    {
-      "tanggal": "2026-11-16",
-      "sumber": "RRI",
-      "judul": "Wabup Merauke Apresiasi Produk Mocaf Muting",
-      "ringkas": "RRI.CO.ID, Merauke: Wakil Bupati Merauke, Dr. Fauzun Nihayah, S.H.I., M.H., mengapresiasi pengembangan produk olahan ubi lokal menjadi Modified Cassava Flour (Mocaf) di…",
-      "url": "https://rri.co.id/merauke/asta-cita/2899038/wabup-merauke-apresiasi-produk-mocaf-muting",
-      "cover": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/merauke/thumbs/xl_1794796730649368_d67804ebb4_berita_merauke.webp",
-      "otomatis": true,
-      "kategori": "Kampung Merauke",
       "ditemukan": "2026-11-22"
     }
   ]
