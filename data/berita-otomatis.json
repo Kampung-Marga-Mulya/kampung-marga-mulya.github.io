@@ -270,6 +270,17 @@
   ],
   "terkait": [
     {
+      "tanggal": "2026-12-12",
+      "sumber": "Metro TV News",
+      "judul": "Festival Transmigrasi Papua 2026 Perkenalkan Potensi Unggulan Kawasan Transmigrasi",
+      "ringkas": "Festival Transmigrasi Papua 2026 menjadi momentum untuk memperkenalkan berbagai potensi dan hasil pengembangan kawasan transmigrasi di Tanah Papua.",
+      "url": "https://www.metrotvnews.com/read/bzGC2pWR-festival-transmigrasi-papua-2026-perkenalkan-potensi-unggulan-kawasan-transmigrasi",
+      "cover": "https://cdn25.metrotvnews.com/dynamic/content/2026/12/12/bzGC2pWR/a_6b1d1d23ab1d6.jpeg?w=1024",
+      "otomatis": true,
+      "kategori": "Transmigrasi",
+      "ditemukan": "2026-12-12"
+    },
+    {
       "tanggal": "2026-12-09",
       "sumber": "ANTARA",
       "judul": "TEP UGM dampingi warga Merauke kembangkan 16 produk UMKM",
@@ -520,17 +531,6 @@
       "cover": "https://www.bing.com/th?id=ONUT.A-HymQBVUk-bGP68YnUgLA&pid=News&w=640&h=360&c=14",
       "otomatis": true,
       "kategori": "Harga pangan",
-      "ditemukan": "2026-11-22"
-    },
-    {
-      "tanggal": "2026-11-16",
-      "sumber": "RRI",
-      "judul": "Perkuat Kapasitas Petani Sawit Mandiri, TEP UGM Gelar Pelatihan GAP Bagi Petani",
-      "ringkas": "RRI.CO.ID, Merauke : Tim Ekspedisi Patriot Universitas Gadjah Mada (UGM) PS005 yang diketuai oleh Dr. Sri Rahayoe menyelenggarakan kegiatan “Sosialisasi dan Pelatihan…",
-      "url": "https://rri.co.id/merauke/berita-lain/2898507/perkuat-kapasitas-petani-sawit-mandiri-tep-ugm-gelar-pelatihan-gap-bagi-petani",
-      "cover": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/merauke/thumbs/xl_1794785240229595_301152aedd_berita_merauke.webp",
-      "otomatis": true,
-      "kategori": "Pertanian Merauke",
       "ditemukan": "2026-11-22"
     }
   ]
