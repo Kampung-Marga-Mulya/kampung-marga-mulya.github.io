@@ -1,5 +1,5 @@
 {
-  "diperiksa": "2026-12-13",
+  "diperiksa": "2026-12-14",
   "berita": [
     {
       "tanggal": "2026-11-30",
@@ -270,6 +270,17 @@
   ],
   "terkait": [
     {
+      "tanggal": "2026-12-13",
+      "sumber": "Kompasiana",
+      "judul": "JELANG NATARU, STABILITAS HARGA SEMBAKO DI PAPUA SELATAN DiUji: GULA Naik",
+      "ringkas": "Pantauan di lapangan menunjukkan pola yang berulang setiap tahun: permintaan naik, distribusi dari luar Papua Selatan tersendat, dan harga komoditas ...",
+      "url": "https://www.kompasiana.com/antonibambang8082/6b1e3f3f34777c2c2b3e9067/jelang-nataru-stabilitas-harga-sembako-di-papua-selatan-diuji-gula-naik",
+      "cover": "https://www.bing.com/th?id=ONUT.vMkZizonjQXDJVguzIJhDw&pid=News&w=640&h=360&c=14",
+      "otomatis": true,
+      "kategori": "Harga pangan",
+      "ditemukan": "2026-12-14"
+    },
+    {
       "tanggal": "2026-12-12",
       "sumber": "Metro TV News",
       "judul": "Festival Transmigrasi Papua 2026 Perkenalkan Potensi Unggulan Kawasan Transmigrasi",
@@ -518,17 +529,6 @@
       "ringkas": "Harga cabai rawit di pasar Merauke kembali mengalami penurunan setelah sehari sebelumnya sempat menembus Rp 200.000 per kilogram.",
       "url": "https://www.ceposonline.com/merauke/2611170029/sempat-tembus-rp-200-ribu-harga-cabai-rawit-di-merauke-turun-jadi-rp170-ribu-per-kilogram",
       "cover": "https://cdn-jjmn.jawapos.com/images/6/2026/11/17/penjualan-cabai-rawit-di-merauke-ceposonlinecomsulo-B88rH.webp",
-      "otomatis": true,
-      "kategori": "Harga pangan",
-      "ditemukan": "2026-11-22"
-    },
-    {
-      "tanggal": "2026-11-16",
-      "sumber": "Suara Merauke (Pemkab Merauke)",
-      "judul": "Harga Cabai Melonjak Hingga 200 Ribu Per Kilogram, Pemkab Merauke Siapkan Pasokan dari Jayapura",
-      "ringkas": "Merauke - Pemerintah Kabupaten Merauke menyiapkan langkah untuk menekan kenaikan harga cabai rawit yang menjadi salah satu komoditas penyumbang inflasi di daerah…",
-      "url": "https://suara.merauke.go.id/post/5410/harga-cabai-melonjak-hingga-200-ribu-per-kilogram-pemkab-merauke-siapkan-pasokan-dari-jayapura.html",
-      "cover": "https://www.bing.com/th?id=ONUT.A-HymQBVUk-bGP68YnUgLA&pid=News&w=640&h=360&c=14",
       "otomatis": true,
       "kategori": "Harga pangan",
       "ditemukan": "2026-11-22"
