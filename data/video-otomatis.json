@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-14T07:13+09:00",
+ "diperiksa": "2026-12-14T23:53+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -10,7 +10,7 @@
    "kanal": "kodim1707merauke",
    "keterangan": "TNI AD WUJUDKAN AIR BERSIH, KODIM 1707/MERAUKE HADIR ATASI KESULITAN WARGA RT.09 MARGA MULYA Merauke, Papua Selatan - Ketersediaan air bersih menjadi kebutuhan mendasar bagi masyarakat, terlebih saat musim kemarau. Kondisi tersebut turut dirasakan warga RT.09, Kampung Marga Mulya, Distrik Semangga, Kabupaten Merauke, khususnya jamaah Mushola Al Barokah yang selama bertahun-tahun mengandalkan air d",
    "tanggal": "2026-09-14",
-   "suka": 1153,
+   "suka": 1152,
    "rasio": "9:16",
    "ditemukan": "2026-11-06",
    "rasio_sampul": 1.778,
@@ -176,22 +176,6 @@
    "skor": 7.729
   },
   {
-   "platform": "youtube",
-   "id": "FeS3BFihQts",
-   "url": "https://www.youtube.com/watch?v=FeS3BFihQts",
-   "judul": "TNI AD WUJUDKAN AIR BERSIH DI RT 09 MARGA MULYA - MERAUKE",
-   "kanal": "Kodim 1707 Merauke",
-   "tanggal": "2026-10-15",
-   "tanggal_kira": true,
-   "tayang": 63,
-   "durasi": 192,
-   "rasio": "16:9",
-   "ditemukan": "2026-11-04",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-FeS3BFihQts.jpg",
-   "skor": 7.524
-  },
-  {
    "platform": "instagram",
    "id": "DdEgtLmCcJ8",
    "url": "https://www.instagram.com/reel/DdEgtLmCcJ8/",
@@ -204,6 +188,22 @@
    "rasio_sampul": 0.562,
    "sampul": "assets/img/video/instagram-DdEgtLmCcJ8.jpg",
    "skor": 7.348
+  },
+  {
+   "platform": "youtube",
+   "id": "FeS3BFihQts",
+   "url": "https://www.youtube.com/watch?v=FeS3BFihQts",
+   "judul": "TNI AD WUJUDKAN AIR BERSIH DI RT 09 MARGA MULYA - MERAUKE",
+   "kanal": "Kodim 1707 Merauke",
+   "tanggal": "2026-09-15",
+   "tanggal_kira": true,
+   "tayang": 63,
+   "durasi": 192,
+   "rasio": "16:9",
+   "ditemukan": "2026-11-04",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-FeS3BFihQts.jpg",
+   "skor": 7.121
   },
   {
    "platform": "youtube",
@@ -245,7 +245,7 @@
    "kanal": "Leksono Japa",
    "tanggal": "2025-12-14",
    "tanggal_kira": true,
-   "tayang": 2311,
+   "tayang": 2313,
    "durasi": 933,
    "rasio": "16:9",
    "ditemukan": "2026-11-04",
@@ -438,22 +438,6 @@
   },
   {
    "platform": "youtube",
-   "id": "j6LGQ3EpiwM",
-   "url": "https://www.youtube.com/watch?v=j6LGQ3EpiwM",
-   "judul": "KARNAVAL SEMANGGA 2 MARGA MULYA, MERAUKE 15 AGUSTUS 2024",
-   "kanal": "zefan studio",
-   "tanggal": "2024-12-14",
-   "tanggal_kira": true,
-   "tayang": 310,
-   "durasi": 434,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-14",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-j6LGQ3EpiwM.jpg",
-   "skor": 6.169
-  },
-  {
-   "platform": "youtube",
    "id": "bDjz-3gVRMI",
    "url": "https://www.youtube.com/watch?v=bDjz-3gVRMI",
    "judul": "PENINJAUAN KDKMP OLEH ITJEN TNI DAN PT APN DI KAMPUNG MARGA MULYA MERAUKE",
@@ -502,35 +486,19 @@
   },
   {
    "platform": "youtube",
-   "id": "DlUvHbFk2vs",
-   "url": "https://www.youtube.com/watch?v=DlUvHbFk2vs",
-   "judul": "HENGAR VLOG #3 - WARGA MARGA MULYA - MERAUKE",
-   "kanal": "Hendrikus Ngarbingan",
-   "tanggal": "2020-12-15",
+   "id": "LUCH4yWc_cw",
+   "url": "https://www.youtube.com/watch?v=LUCH4yWc_cw",
+   "judul": "TPQ Al Ittihad marga mulya merauke papua",
+   "kanal": "BUNDA RAHMA",
+   "tanggal": "2021-12-15",
    "tanggal_kira": true,
-   "tayang": 289,
-   "durasi": 720,
+   "tayang": 256,
+   "durasi": 151,
    "rasio": "16:9",
-   "ditemukan": "2026-12-12",
+   "ditemukan": "2026-12-14",
    "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-DlUvHbFk2vs.jpg",
-   "skor": 6.142
-  },
-  {
-   "platform": "youtube",
-   "id": "HrxJHBLGFEU",
-   "url": "https://www.youtube.com/watch?v=HrxJHBLGFEU",
-   "judul": "KARNAVAL SEMANGGA 2 MARGA MULYA, Dalam Rangka HUT RI KE 79 Tahun, MERAUKE 15 AGUSTUS 2024...",
-   "kanal": "TUKANG PHOTO ART",
-   "tanggal": "2024-12-14",
-   "tanggal_kira": true,
-   "tayang": 281,
-   "durasi": 773,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-10",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-HrxJHBLGFEU.jpg",
-   "skor": 6.14
+   "sampul": "assets/img/video/youtube-LUCH4yWc_cw.jpg",
+   "skor": 6.107
   },
   {
    "platform": "youtube",
@@ -608,6 +576,38 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-B_BAq4rco-g.jpg",
    "skor": 5.77
+  },
+  {
+   "platform": "youtube",
+   "id": "T8GhVE0_MsU",
+   "url": "https://www.youtube.com/watch?v=T8GhVE0_MsU",
+   "judul": "upacara Bendera HUT RI KE 79,KAMPUNG MARGA MULYA MERAUKE PAPUA SELATAN",
+   "kanal": "Mas Blenk Makarena",
+   "tanggal": "2024-12-14",
+   "tanggal_kira": true,
+   "tayang": 77,
+   "durasi": 247,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-14",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-T8GhVE0_MsU.jpg",
+   "skor": 5.768
+  },
+  {
+   "platform": "youtube",
+   "id": "Rr33aaAKEFA",
+   "url": "https://www.youtube.com/watch?v=Rr33aaAKEFA",
+   "judul": "Acara Rama Tama Warga Kampung Marga Mulya Semangga Dua Provinsi Papua Selatan",
+   "kanal": "Sobat HT",
+   "tanggal": "2023-12-15",
+   "tanggal_kira": true,
+   "tayang": 74,
+   "durasi": 314,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-14",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-Rr33aaAKEFA.jpg",
+   "skor": 5.75
   }
  ]
 }
