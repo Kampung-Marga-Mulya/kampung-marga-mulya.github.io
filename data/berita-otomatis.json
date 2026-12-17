@@ -270,6 +270,17 @@
   ],
   "terkait": [
     {
+      "tanggal": "2026-12-17",
+      "sumber": "Metro TV News",
+      "judul": "Wanam Papua Selatan Disiapkan Jadi Pusat Cadangan Pangan Nasional",
+      "ringkas": "Pemerintah menyiapkan kawasan Wanam di Merauke, Papua Selatan, sebagai PSN dan pusat cadangan pangan nasional lewat cetak sawah 1 juta hektare.",
+      "url": "https://www.metrotvnews.com/play/NrWCgZ5W-wanam-papua-selatan-disiapkan-jadi-pusat-cadangan-pangan-nasional",
+      "cover": "https://cdn25.metrotvnews.com/content/2026/12/17/NrWCgZ5W/t_6b23a75b7eb43.jpg",
+      "otomatis": true,
+      "kategori": "Pertanian Merauke",
+      "ditemukan": "2026-12-17"
+    },
+    {
       "tanggal": "2026-12-13",
       "sumber": "Kompasiana",
       "judul": "JELANG NATARU, STABILITAS HARGA SEMBAKO DI PAPUA SELATAN DiUji: GULA Naik",
@@ -520,17 +531,6 @@
       "cover": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/merauke/thumbs/xl_file_6afd034a5d7741.35739142.webp",
       "otomatis": true,
       "kategori": "Pertanian Merauke",
-      "ditemukan": "2026-11-22"
-    },
-    {
-      "tanggal": "2026-11-17",
-      "sumber": "Cepos Online",
-      "judul": "Sempat Tembus Rp 200 Ribu, Harga Cabai Rawit di Merauke Turun Jadi Rp170 Ribu per Kilogram",
-      "ringkas": "Harga cabai rawit di pasar Merauke kembali mengalami penurunan setelah sehari sebelumnya sempat menembus Rp 200.000 per kilogram.",
-      "url": "https://www.ceposonline.com/merauke/2611170029/sempat-tembus-rp-200-ribu-harga-cabai-rawit-di-merauke-turun-jadi-rp170-ribu-per-kilogram",
-      "cover": "https://cdn-jjmn.jawapos.com/images/6/2026/11/17/penjualan-cabai-rawit-di-merauke-ceposonlinecomsulo-B88rH.webp",
-      "otomatis": true,
-      "kategori": "Harga pangan",
       "ditemukan": "2026-11-22"
     }
   ]
