@@ -1,5 +1,5 @@
 {
-  "diperiksa": "2026-12-17",
+  "diperiksa": "2026-12-18",
   "berita": [
     {
       "tanggal": "2026-11-30",
@@ -281,6 +281,17 @@
       "ditemukan": "2026-12-17"
     },
     {
+      "tanggal": "2026-12-17",
+      "sumber": "Metro TV News",
+      "judul": "Patriot di Tanah Harapan",
+      "ringkas": "Program transmigrasi di Indonesia kini diarahkan untuk bertransformasi dari sekadar pemindahan penduduk menjadi penciptaan pusat-pusat pertumbuhan ekonomi baru.",
+      "url": "https://www.metrotvnews.com/play/bzGC2gDe-patriot-di-tanah-harapan",
+      "cover": "https://cdn25.metrotvnews.com/content/2026/12/17/bzGC2gDe/t_6b241519dab26.jpg",
+      "otomatis": true,
+      "kategori": "Transmigrasi",
+      "ditemukan": "2026-12-18"
+    },
+    {
       "tanggal": "2026-12-13",
       "sumber": "Kompasiana",
       "judul": "JELANG NATARU, STABILITAS HARGA SEMBAKO DI PAPUA SELATAN DiUji: GULA Naik",
@@ -378,6 +389,17 @@
       "otomatis": true,
       "kategori": "Pertanian Merauke",
       "ditemukan": "2026-11-30"
+    },
+    {
+      "tanggal": "2026-11-30",
+      "sumber": "Kompas TV",
+      "judul": "Harga Cabai Rawit di Merauke Turun Jadi Rp150 Ribu per Kilogram",
+      "ringkas": "Harga cabai rawit di Pasar Wamanggu, Kabupaten Merauke, mengalami penurunan dalam tiga hari terakhir",
+      "url": "https://www.kompas.tv/regional/704869/harga-cabai-rawit-di-merauke-turun-jadi-rp150-ribu-per-kilogram",
+      "cover": "https://media-origin.kompas.tv/library/image/content_article/article_img/20261130082535.webp",
+      "otomatis": true,
+      "kategori": "Harga pangan",
+      "ditemukan": "2026-12-18"
     },
     {
       "tanggal": "2026-11-29",
@@ -510,28 +532,6 @@
       "otomatis": true,
       "kategori": "Pertanian Merauke",
       "ditemukan": "2026-11-20"
-    },
-    {
-      "tanggal": "2026-11-19",
-      "sumber": "Journalarta",
-      "judul": "Jagung SPHP Tersalur 222,4 Ribu Ton",
-      "ringkas": "Bapanas mencatat jagung SPHP tersalur 222,4 ribu ton per 5 November 2026. Alokasi tahun ini 391,9 ribu ton, naik hampir 8 kali dari 2025.",
-      "url": "https://journalarta.com/news/2026/11/19/jagung-sphp-222-ribu-ton-alokasi-2026-naik/",
-      "cover": "https://journalarta.com/wp-content/uploads/2026/11/source_press-bapanas-salurkan-2224-ribu-ton-jagu-1795061092-ja-discover-1280x720.jpg",
-      "otomatis": true,
-      "kategori": "Pertanian Merauke",
-      "ditemukan": "2026-11-22"
-    },
-    {
-      "tanggal": "2026-11-18",
-      "sumber": "RRI",
-      "judul": "Wabup Dorong Penguatan SDM Pertanian Salor",
-      "ringkas": "RRI.CO.ID, Merauke : Wakil Bupati Merauke, Dr. Fauzun Nihayah, S.H.I.,M.H., mendorong penguatan sumber daya manusia (SDM) sebagai salah satu kunci dalam mengembangkan…",
-      "url": "https://rri.co.id/merauke/asta-cita/2904815/wabup-dorong-penguatan-sdm-pertanian-salor",
-      "cover": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/merauke/thumbs/xl_file_6afd034a5d7741.35739142.webp",
-      "otomatis": true,
-      "kategori": "Pertanian Merauke",
-      "ditemukan": "2026-11-22"
     }
   ]
 }
