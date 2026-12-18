@@ -1,5 +1,5 @@
 {
-  "diperiksa": "2026-12-18",
+  "diperiksa": "2026-12-19",
   "berita": [
     {
       "tanggal": "2026-11-30",
@@ -22,6 +22,28 @@
       "otomatis": true,
       "kategori": "Marga Mulya",
       "ditemukan": "2026-12-10"
+    },
+    {
+      "tanggal": "2026-11-16",
+      "sumber": "Tirto.ID",
+      "judul": "Daftar Wilayah di Papua yang Alami Karhutla Menurut Data Terbaru",
+      "ringkas": "BMKG mendeteksi 173 titik api di delapan kabupaten pada empat provinsi di Papua. Merauke terbanyak dengan 153 titik.",
+      "url": "https://tirto.id/karhutla-papua-november-2026-daftar-daerah-dan-jumlah-titik-api-idQ6",
+      "cover": "https://mmc.tirto.id/image/otf/1240x0/2026/11/16/fotojet-20_ratio-16x9.jpg",
+      "otomatis": true,
+      "kategori": "Marga Mulya",
+      "ditemukan": "2026-12-19"
+    },
+    {
+      "tanggal": "2026-11-13",
+      "sumber": "Jawa Pos",
+      "judul": "Warga Kritik Penanganan Karhutla Malah Kena Moderasi, Informasi Kabut Asap Ikut Terancam",
+      "ringkas": "Warga mengkritik penanganan karhutla, namun informasi yang dibutuhkan malah terkena moderasi di media sosial. Simak selengkapnya.",
+      "url": "https://www.jawapos.com/teknologi/2611130307/warga-kritik-penanganan-karhutla-malah-kena-moderasi-informasi-kabut-asap-ikut-terancam?page=all",
+      "cover": "https://cdn-assets.jawapos.com/images/1/2026/11/09/polisi-bersama-warga-saat-memadamkan-karhutla-yang-terjadi-di-rt-09-kampung-marga-mulya-distrik-semangga-kabupaten-merauke-cepos-online-SATOh.webp",
+      "otomatis": true,
+      "kategori": "Marga Mulya",
+      "ditemukan": "2026-12-19"
     },
     {
       "tanggal": "2026-11-10",
@@ -292,6 +314,17 @@
       "ditemukan": "2026-12-18"
     },
     {
+      "tanggal": "2026-12-17",
+      "sumber": "Media Indonesia",
+      "judul": "Hukuman Transmigrasi-Restoratif untuk Sindikat Makar Menghemat Biaya Lapas, Merintis Kota Baru di Papua",
+      "ringkas": "hukuman transmigrasi-restoratif memberdayakan kepandaian dan kemampuan teknis mereka yang terjerat kasus hukum berat menjadi perintis pembangunan kota baru di Papua…",
+      "url": "https://mediaindonesia.com/opini/968408/hukuman-transmigrasi-restoratif-untuk-sindikat-makar-menghemat-biaya-lapas-merintis-kota-baru-di-papua",
+      "cover": "https://asset.mediaindonesia.com/news/2026/12/17/1797481851_04d93b7774948f5d2e5a.jpg",
+      "otomatis": true,
+      "kategori": "Transmigrasi",
+      "ditemukan": "2026-12-19"
+    },
+    {
       "tanggal": "2026-12-13",
       "sumber": "Kompasiana",
       "judul": "JELANG NATARU, STABILITAS HARGA SEMBAKO DI PAPUA SELATAN DiUji: GULA Naik",
@@ -521,17 +554,6 @@
       "otomatis": true,
       "kategori": "Kampung Merauke",
       "ditemukan": "2026-11-19"
-    },
-    {
-      "tanggal": "2026-11-19",
-      "sumber": "kumparan",
-      "judul": "Dari Persemaian hingga Penanaman, Siswa SMA ECA Belajar Langsung Menanam Cabai Neno IPB",
-      "ringkas": "Oleh Farhan Fauzul Azhim",
-      "url": "https://kumparan.com/farhan-fauzul/dari-persemaian-hingga-penanaman-siswa-sma-eca-belajar-langsung-menanam-cabai-neno-ipb-28b8En9EAYw",
-      "cover": "https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_640,h_336/g_south,l_og_user_zprw89/co_rgb:ffffff,g_south_west,l_text:Heebo_20_bold:Konten%20dari%20Pengguna%0DFarhan%20Fauzul%20Azhim,x_140,y_26/v1634025439/01m3s72xp6jbsvnpb05r1pcde2.jpg",
-      "otomatis": true,
-      "kategori": "Pertanian Merauke",
-      "ditemukan": "2026-11-20"
     }
   ]
 }
