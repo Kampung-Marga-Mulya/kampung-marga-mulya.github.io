@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-18T07:29+09:00",
+ "diperiksa": "2026-12-18T14:53+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -309,18 +309,6 @@
   },
   {
    "platform": "youtube",
-   "id": "xH1UZn6oYB4",
-   "url": "https://www.youtube.com/watch?v=xH1UZn6oYB4",
-   "judul": "detik detik keberangkatan untuk mengikuti karnaval di kampung marga mulya semangga 2 #shorts",
-   "kanal": "TIYO DRTX",
-   "rasio": "9:16",
-   "ditemukan": "2026-12-11",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-xH1UZn6oYB4.jpg",
-   "skor": 6.704
-  },
-  {
-   "platform": "youtube",
    "id": "SyyhKW3Mygg",
    "url": "https://www.youtube.com/watch?v=SyyhKW3Mygg",
    "judul": "Kepala Kampung Marga Mulya ZUBAIDAH ALFAKIR Khotbah IDUL FITRI 1442 H #idulfitrimargamulya#merauke",
@@ -605,6 +593,22 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-XRGqKjXkVmo.jpg",
    "skor": 5.864
+  },
+  {
+   "platform": "youtube",
+   "id": "XJ42WnKHTtI",
+   "url": "https://www.youtube.com/watch?v=XJ42WnKHTtI",
+   "judul": "Pembaruan saluran air marga mulya semangga dua",
+   "kanal": "EL Marhume",
+   "tanggal": "2021-12-19",
+   "tanggal_kira": true,
+   "tayang": 94,
+   "durasi": 123,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-18",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-XJ42WnKHTtI.jpg",
+   "skor": 5.818
   }
  ]
 }
