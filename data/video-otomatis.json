@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-19T07:25+09:00",
+ "diperiksa": "2026-12-19T14:42+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -147,21 +147,6 @@
    "rasio_sampul": 0.563,
    "sampul": "assets/img/video/facebook-1021361486911765.jpg",
    "skor": 8.606
-  },
-  {
-   "platform": "youtube",
-   "id": "GstSi_HcxI4",
-   "url": "https://www.youtube.com/watch?v=GstSi_HcxI4",
-   "judul": "4 Unit Kubah Menuju Masjid Yayasan “Nurul Huda” Marga Mulya, Merauke #kubahindonesia#shorts",
-   "kanal": "GunturKubahID",
-   "keterangan": "Kubah untuk Masjid Yayasan “Nurul Huda” Marga Mulya, Kampung Marga Mulya, Distrik Semangga, Kabupaten Merauke, Provinsi Papua Selatan, memasuki tahap pengiriman. Proyek ini terdiri dari 4 unit kubah, masing-masing berukuran diameter 1,1 meter × tinggi 80 cm dengan material Galvalume. Semoga proses pengiriman berjalan lancar hingga kubah tiba di lokasi dan dapat melanjutkan tahapan pembangunan beri",
-   "tanggal": "2026-09-09",
-   "durasi": 52,
-   "rasio": "9:16",
-   "ditemukan": "2026-12-17",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-GstSi_HcxI4.jpg",
-   "skor": 8.293
   },
   {
    "platform": "facebook",
@@ -531,35 +516,19 @@
   },
   {
    "platform": "youtube",
-   "id": "DlUvHbFk2vs",
-   "url": "https://www.youtube.com/watch?v=DlUvHbFk2vs",
-   "judul": "HENGAR VLOG #3 - WARGA MARGA MULYA - MERAUKE",
-   "kanal": "Hendrikus Ngarbingan",
-   "tanggal": "2020-12-20",
-   "tanggal_kira": true,
-   "tayang": 289,
-   "durasi": 720,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-18",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-DlUvHbFk2vs.jpg",
-   "skor": 6.142
-  },
-  {
-   "platform": "youtube",
    "id": "HrxJHBLGFEU",
    "url": "https://www.youtube.com/watch?v=HrxJHBLGFEU",
    "judul": "KARNAVAL SEMANGGA 2 MARGA MULYA, Dalam Rangka HUT RI KE 79 Tahun, MERAUKE 15 AGUSTUS 2024...",
    "kanal": "TUKANG PHOTO ART",
    "tanggal": "2024-12-19",
    "tanggal_kira": true,
-   "tayang": 281,
+   "tayang": 282,
    "durasi": 773,
    "rasio": "16:9",
    "ditemukan": "2026-12-15",
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-HrxJHBLGFEU.jpg",
-   "skor": 6.14
+   "skor": 6.141
   },
   {
    "platform": "youtube",
@@ -608,6 +577,35 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-XRGqKjXkVmo.jpg",
    "skor": 5.864
+  },
+  {
+   "platform": "youtube",
+   "id": "XJ42WnKHTtI",
+   "url": "https://www.youtube.com/watch?v=XJ42WnKHTtI",
+   "judul": "Pembaruan saluran air marga mulya semangga dua",
+   "kanal": "EL Marhume",
+   "tanggal": "2021-12-20",
+   "tanggal_kira": true,
+   "tayang": 94,
+   "durasi": 123,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-19",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-XJ42WnKHTtI.jpg",
+   "skor": 5.818
+  },
+  {
+   "platform": "youtube",
+   "id": "GstSi_HcxI4",
+   "url": "https://www.youtube.com/watch?v=GstSi_HcxI4",
+   "judul": "4 Unit Kubah Menuju Masjid Yayasan “Nurul Huda” Marga Mulya, Merauke #kubahindonesia#shorts",
+   "kanal": "GunturKubahID",
+   "tanggal": "2026-09-09",
+   "rasio": "9:16",
+   "ditemukan": "2026-12-17",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-GstSi_HcxI4.jpg",
+   "skor": 5.793
   }
  ]
 }
