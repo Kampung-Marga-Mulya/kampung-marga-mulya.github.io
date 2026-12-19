@@ -1,5 +1,5 @@
 {
-  "diperiksa": "2026-12-19",
+  "diperiksa": "2026-12-20",
   "berita": [
     {
       "tanggal": "2026-11-30",
@@ -292,6 +292,17 @@
   ],
   "terkait": [
     {
+      "tanggal": "2026-12-19",
+      "sumber": "Kompasiana",
+      "judul": "Drone di Atas Sawah, Benarkah Biaya Bertani Semakin Murah?",
+      "ringkas": "Drone di Atas Sawah, Benarkah Biaya Bertani Semakin Murah?",
+      "url": "https://www.kompasiana.com/alifarjuli9327/6b260bdec925c44ab01e6f8a/drone-di-atas-sawah-benarkah-biaya-bertani-semakin-murah",
+      "cover": "https://assets-a1.kompasiana.com/items/album/2026/12/19/1000120326-6b260b8aed6415371f15d1b5.jpg?t=o&v=1200",
+      "otomatis": true,
+      "kategori": "Pertanian Merauke",
+      "ditemukan": "2026-12-20"
+    },
+    {
       "tanggal": "2026-12-17",
       "sumber": "Metro TV News",
       "judul": "Wanam Papua Selatan Disiapkan Jadi Pusat Cadangan Pangan Nasional",
@@ -543,17 +554,6 @@
       "otomatis": true,
       "kategori": "Kampung Merauke",
       "ditemukan": "2026-11-22"
-    },
-    {
-      "tanggal": "2026-11-19",
-      "sumber": "Katadata",
-      "judul": "Fatkhurokhman : Swasembada Gula Merauke: Etika Bisnis dan Hak Masyarakat Adat - Opini Katadata.co.id",
-      "ringkas": "Proyek swasembada gula Merauke perlu mengedepankan etika bisnis, prinsip ESG, perlindungan hak masyarakat adat, dan keberlanjutan lingkungan agar manfaat pembangunan…",
-      "url": "https://katadata.co.id/indepth/opini/6afd4835b4026/swasembada-gula-merauke-etika-bisnis-dan-hak-masyarakat-adat",
-      "cover": "https://cdn1.katadata.co.id/media/images/thumb/2026/11/18/Fatkhurokhman-2026_11_18-13_34_09_9d63214ae1885fff7fbe8dd3cb8654c2_960x640_thumb.jpg",
-      "otomatis": true,
-      "kategori": "Kampung Merauke",
-      "ditemukan": "2026-11-19"
     }
   ]
 }
