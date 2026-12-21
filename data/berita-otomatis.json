@@ -1,5 +1,5 @@
 {
-  "diperiksa": "2026-12-20",
+  "diperiksa": "2026-12-21",
   "berita": [
     {
       "tanggal": "2026-11-30",
@@ -336,6 +336,17 @@
       "ditemukan": "2026-12-19"
     },
     {
+      "tanggal": "2026-12-16",
+      "sumber": "Medcom.id",
+      "judul": "​Pemerintah Capai Swasembada Delapan Komoditas, Cadangan Beras Tembus 4,39 Juta Ton",
+      "ringkas": "Berdasarkan evaluasi tahunan sektor pertanian 2026, komoditas yang telah mencapai swasembada meliputi beras, jagung, telur ayam ras, daging, bawang merah, serta gula.",
+      "url": "https://www.medcom.id/nasional/peristiwa/eN44j03N-pemerintah-capai-swasembada-delapan-komoditas-cadangan-beras-tembus-4-39-juta-ton",
+      "cover": "https://cdn.medcom.id/dynamic/content/2026/12/16/1861083/967Y8KwnFc.jpg?w=1024",
+      "otomatis": true,
+      "kategori": "Peternakan",
+      "ditemukan": "2026-12-21"
+    },
+    {
       "tanggal": "2026-12-13",
       "sumber": "Kompasiana",
       "judul": "JELANG NATARU, STABILITAS HARGA SEMBAKO DI PAPUA SELATAN DiUji: GULA Naik",
@@ -488,72 +499,6 @@
       "otomatis": true,
       "kategori": "Pertanian Merauke",
       "ditemukan": "2026-11-21"
-    },
-    {
-      "tanggal": "2026-11-20",
-      "sumber": "kumparan",
-      "judul": "Petani di Merauke Dilatih untuk Produksi Benih Padi Sendiri",
-      "ringkas": "Para petani didorong untuk membuat benih padih secara mandiri.",
-      "url": "https://kumparan.com/kumparannews/petani-di-merauke-dilatih-untuk-produksi-benih-padi-sendiri-28cBiAxNf3o",
-      "cover": "https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_640,h_336/g_south,l_og_kumparan_zscykb/co_rgb:ffffff,g_south_west,l_text:Heebo_20_bold:Konten%20Redaksi%20kumparan%0DkumparanNEWS,x_140,y_26/v1634025439/01m7y4arvaddhwczr9fpztnstp.jpg",
-      "otomatis": true,
-      "kategori": "Pertanian Merauke",
-      "ditemukan": "2026-11-21"
-    },
-    {
-      "tanggal": "2026-11-20",
-      "sumber": "RRI",
-      "judul": "Dinas TPHP Merauke Sampaikan Kebutuhan Cadangan Pangan",
-      "ringkas": "RRI.CO.ID, Merauke : Kepala Dinas Tanaman Pangan, Hortikultura, dan Perkebunan Kabupaten Merauke, Yosefa Loise Rumaseuw, menyampaikan kebutuhan dukungan pemerintah…",
-      "url": "https://rri.co.id/merauke/daerah-3t/2908648/dinas-tphp-merauke-sampaikan-kebutuhan-cadangan-pangan",
-      "cover": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/merauke/thumbs/xl_file_6afe8e0842c8c4.60751220.webp",
-      "otomatis": true,
-      "kategori": "Pertanian Merauke",
-      "ditemukan": "2026-11-22"
-    },
-    {
-      "tanggal": "2026-11-20",
-      "sumber": "Suara Merauke (Pemkab Merauke)",
-      "judul": "Anggaran Terbatas, Dinas Tanaman Pangan Merauke Akui Pendampingan Petani Belum Maksimal",
-      "ringkas": "Merauke - Keterbatasan anggaran masih menjadi kendala bagi Dinas Tanaman Pangan, Hortikultura dan Perkebunan Kabupaten Merauke dalam meningkatkan produksi pertanian…",
-      "url": "https://suara.merauke.go.id/post/5418/anggaran-terbatas-dinas-tanaman-pangan-merauke-akui-pendampingan-petani-belum-maksimal.html",
-      "cover": "https://www.bing.com/th?id=ONUT.KNqCgbfxGfNOdEstgFkKBw&pid=News&w=640&h=360&c=14",
-      "otomatis": true,
-      "kategori": "Pertanian Merauke",
-      "ditemukan": "2026-11-22"
-    },
-    {
-      "tanggal": "2026-11-20",
-      "sumber": "RRI",
-      "judul": "Kodam XXIV/MT Bekali Yonif TP Jajaran Brigif 83/Bugodi Melalui Bimtek Pajale",
-      "ringkas": "RRI.CO.ID,Merauke: Kodam XXIV/Mandala Trikora terus memperkuat kemampuan dan keterampilan prajurit di bidang pertanian guna mendukung program ketahanan pangan nasional.…",
-      "url": "https://rri.co.id/merauke/daerah-3t/2910613/kodam-xxivmt-bekali-yonif-tp-jajaran-brigif-83bugodi-melalui-bimtek-pajale",
-      "cover": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/merauke/thumbs/xl_file_6aff7ced150e62.43715782.webp",
-      "otomatis": true,
-      "kategori": "Pertanian Merauke",
-      "ditemukan": "2026-11-22"
-    },
-    {
-      "tanggal": "2026-11-20",
-      "sumber": "Suara Merauke (Pemkab Merauke)",
-      "judul": "Perkuat Ketahanan Pangan, Merauke Dorong Cadangan Beras dan Inseminasi Buatan",
-      "ringkas": "Merauke - Dinas Ketahanan Pangan, Peternakan dan Kesehatan Hewan Kabupaten Merauke memanfaatkan dukungan dana Otonomi Khusus (Otsus) untuk memperkuat Cadangan Pangan…",
-      "url": "https://suara.merauke.go.id/post/5420/perkuat-ketahanan-pangan-merauke-dorong-cadangan-beras-dan-inseminasi-buatan.html",
-      "cover": "https://www.bing.com/th?id=ONUT.1KoiZtX5N257h7fniGQ5VQ&pid=News&w=640&h=360&c=14",
-      "otomatis": true,
-      "kategori": "Peternakan",
-      "ditemukan": "2026-11-22"
-    },
-    {
-      "tanggal": "2026-11-20",
-      "sumber": "RRI",
-      "judul": "KDMP Harapan Makmur Tumbuh Berkat Kemandirian Warga",
-      "ringkas": "RRI.CO.ID Merauke: Koperasi Desa Merah Putih (KDMP) Kampung Harapan Makmur terus menunjukkan perkembangan positif sejak dibentuk pada 2025. Berawal dari keterbatasan…",
-      "url": "https://rri.co.id/merauke/asta-cita/2910698/kdmp-harapan-makmur-tumbuh-berkat-kemandirian-warga",
-      "cover": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/merauke/thumbs/xl_file_6aff94827de5e9.73115430.webp",
-      "otomatis": true,
-      "kategori": "Kampung Merauke",
-      "ditemukan": "2026-11-22"
     }
   ]
 }
