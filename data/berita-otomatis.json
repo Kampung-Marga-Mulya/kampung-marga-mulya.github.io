@@ -1,5 +1,5 @@
 {
-  "diperiksa": "2026-12-22",
+  "diperiksa": "2026-12-23",
   "berita": [
     {
       "tanggal": "2026-11-30",
@@ -292,6 +292,17 @@
   ],
   "terkait": [
     {
+      "tanggal": "2026-12-23",
+      "sumber": "ANTARA",
+      "judul": "Pembangunan jalan akses di Merauke dikebut mendukung program food estate",
+      "ringkas": "Pembangunan jalan akses di Distrik Ilwayab, Kabupaten Merauke, Papua Selatan terus dikebut untuk mendukung pengembangan Kawasan Sentra Produksi Pangan (KSPP) atau food…",
+      "url": "https://mataram.antaranews.com/berita/527802/pembangunan-jalan-akses-di-merauke-dikebut-mendukung-program-food-estate",
+      "cover": "https://cdn.antaranews.com/cache/1200x800/2026/02/02/Jhonlin-bangun-jalan.jpeg",
+      "otomatis": true,
+      "kategori": "Pertanian Merauke",
+      "ditemukan": "2026-12-23"
+    },
+    {
       "tanggal": "2026-12-19",
       "sumber": "Kompasiana",
       "judul": "Drone di Atas Sawah, Benarkah Biaya Bertani Semakin Murah?",
@@ -367,6 +378,17 @@
       "otomatis": true,
       "kategori": "Transmigrasi",
       "ditemukan": "2026-12-12"
+    },
+    {
+      "tanggal": "2026-12-11",
+      "sumber": "ANTARA",
+      "judul": "DPRD Jatim harap Wapres Amran berpihak kepada petani",
+      "ringkas": "Fraksi PDI Perjuangan Dewan Perwakilan Rakyat Daerah (DPRD) Jawa Timur berharap Wakil Presiden RI Andi Amran Sulaiman memperkuat kebijakan yang berpihak ...",
+      "url": "https://jatim.antaranews.com/berita/1130047/dprd-jatim-harap-wapres-amran-berpihak-kepada-petani",
+      "cover": "https://cdn.antaranews.com/cache/1200x800/2026/01/10/IMG-20260110-WA0013.jpg",
+      "otomatis": true,
+      "kategori": "Pertanian Merauke",
+      "ditemukan": "2026-12-23"
     },
     {
       "tanggal": "2026-12-09",
