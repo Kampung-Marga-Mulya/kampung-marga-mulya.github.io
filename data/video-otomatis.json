@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-22T01:11+09:00",
+ "diperiksa": "2026-12-22T09:59+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -269,18 +269,6 @@
   },
   {
    "platform": "youtube",
-   "id": "kfqEWqrPOLc",
-   "url": "https://www.youtube.com/watch?v=kfqEWqrPOLc",
-   "judul": "KREASI TARI JARANAN KRIDA BUDAYA MARGA MULYA MERAUKE",
-   "kanal": "MERAUKE MIX CHANNEL",
-   "rasio": "9:16",
-   "ditemukan": "2026-12-20",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-kfqEWqrPOLc.jpg",
-   "skor": 6.798
-  },
-  {
-   "platform": "youtube",
    "id": "GstSi_HcxI4",
    "url": "https://www.youtube.com/watch?v=GstSi_HcxI4",
    "judul": "4 Unit Kubah Menuju Masjid Yayasan “Nurul Huda” Marga Mulya, Merauke #kubahindonesia#shorts",
@@ -289,6 +277,18 @@
    "ditemukan": "2026-12-20",
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-GstSi_HcxI4.jpg",
+   "skor": 6.798
+  },
+  {
+   "platform": "youtube",
+   "id": "kfqEWqrPOLc",
+   "url": "https://www.youtube.com/watch?v=kfqEWqrPOLc",
+   "judul": "KREASI TARI JARANAN KRIDA BUDAYA MARGA MULYA MERAUKE",
+   "kanal": "MERAUKE MIX CHANNEL",
+   "rasio": "9:16",
+   "ditemukan": "2026-12-20",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-kfqEWqrPOLc.jpg",
    "skor": 6.798
   },
   {
