@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-23T08:31+09:00",
+ "diperiksa": "2026-12-23T15:31+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -321,6 +321,22 @@
   },
   {
    "platform": "youtube",
+   "id": "Z4oLL8MLU_A",
+   "url": "https://www.youtube.com/watch?v=Z4oLL8MLU_A",
+   "judul": "Peringati Hari Juang TNI AD 2026, Pemprov Papua Selatan Hadiri Vicon Baksos Kesehatan Di Marga Mulya",
+   "kanal": "Biro Umum Papua Selatan",
+   "tanggal": "2026-12-23",
+   "tanggal_kira": true,
+   "tayang": 1,
+   "durasi": 129,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-23",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-Z4oLL8MLU_A.jpg",
+   "skor": 6.701
+  },
+  {
+   "platform": "youtube",
    "id": "SyyhKW3Mygg",
    "url": "https://www.youtube.com/watch?v=SyyhKW3Mygg",
    "judul": "Kepala Kampung Marga Mulya ZUBAIDAH ALFAKIR Khotbah IDUL FITRI 1442 H #idulfitrimargamulya#merauke",
@@ -343,13 +359,29 @@
    "kanal": "Leksono Japa",
    "tanggal": "2024-12-23",
    "tanggal_kira": true,
-   "tayang": 1339,
+   "tayang": 1340,
    "durasi": 566,
    "rasio": "16:9",
    "ditemukan": "2026-11-04",
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-NYrnk265P5U.jpg",
    "skor": 6.592
+  },
+  {
+   "platform": "youtube",
+   "id": "6k3LJ-dfkyI",
+   "url": "https://www.youtube.com/watch?v=6k3LJ-dfkyI",
+   "judul": "HABIS UNTUK SEWA ALAT‼️PETANI PADI KAMPUNG MARGAMULYA EKS TRANSMIGRASI SEMANGGA 2 KABUPATEN MERAUKE",
+   "kanal": "Leksono Japa",
+   "tanggal": "2025-12-23",
+   "tanggal_kira": true,
+   "tayang": 580,
+   "durasi": 1193,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-23",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-6k3LJ-dfkyI.jpg",
+   "skor": 6.486
   },
   {
    "platform": "instagram",
@@ -573,38 +605,6 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-m7Zz3j95XTY.jpg",
    "skor": 5.987
-  },
-  {
-   "platform": "youtube",
-   "id": "XRGqKjXkVmo",
-   "url": "https://www.youtube.com/watch?v=XRGqKjXkVmo",
-   "judul": "Prakerin SMK Pertanian Kuler Di kamp. Marga Mulya - Merauke.",
-   "kanal": "Petani Milenial Merauke",
-   "tanggal": "2019-12-25",
-   "tanggal_kira": true,
-   "tayang": 110,
-   "durasi": 203,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-23",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-XRGqKjXkVmo.jpg",
-   "skor": 5.864
-  },
-  {
-   "platform": "youtube",
-   "id": "XJ42WnKHTtI",
-   "url": "https://www.youtube.com/watch?v=XJ42WnKHTtI",
-   "judul": "Pembaruan saluran air marga mulya semangga dua",
-   "kanal": "EL Marhume",
-   "tanggal": "2021-12-24",
-   "tanggal_kira": true,
-   "tayang": 94,
-   "durasi": 123,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-23",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-XJ42WnKHTtI.jpg",
-   "skor": 5.818
   }
  ]
 }
