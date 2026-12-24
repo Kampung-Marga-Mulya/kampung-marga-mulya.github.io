@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-24T08:29+09:00",
+ "diperiksa": "2026-12-24T15:41+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -181,13 +181,29 @@
    "kanal": "STORY AMRY",
    "tanggal": "2026-11-24",
    "tanggal_kira": true,
-   "tayang": 700,
+   "tayang": 702,
    "durasi": 740,
    "rasio": "16:9",
    "ditemukan": "2026-11-04",
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-ascjSfNf2UQ.jpg",
    "skor": 7.734
+  },
+  {
+   "platform": "youtube",
+   "id": "Z4oLL8MLU_A",
+   "url": "https://www.youtube.com/watch?v=Z4oLL8MLU_A",
+   "judul": "Peringati Hari Juang TNI AD 2026, Pemprov Papua Selatan Hadiri Vicon Baksos Kesehatan Di Marga Mulya",
+   "kanal": "Biro Umum Papua Selatan",
+   "tanggal": "2026-12-23",
+   "tanggal_kira": true,
+   "tayang": 58,
+   "durasi": 129,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-23",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-Z4oLL8MLU_A.jpg",
+   "skor": 7.656
   },
   {
    "platform": "instagram",
@@ -266,18 +282,6 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-x0s84dskmJM.jpg",
    "skor": 6.887
-  },
-  {
-   "platform": "youtube",
-   "id": "DlUvHbFk2vs",
-   "url": "https://www.youtube.com/watch?v=DlUvHbFk2vs",
-   "judul": "HENGAR VLOG #3 - WARGA MARGA MULYA - MERAUKE",
-   "kanal": "Hendrikus Ngarbingan",
-   "rasio": "16:9",
-   "ditemukan": "2026-12-23",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-DlUvHbFk2vs.jpg",
-   "skor": 6.817
   },
   {
    "platform": "youtube",
@@ -362,36 +366,6 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-NYrnk265P5U.jpg",
    "skor": 6.592
-  },
-  {
-   "platform": "youtube",
-   "id": "6k3LJ-dfkyI",
-   "url": "https://www.youtube.com/watch?v=6k3LJ-dfkyI",
-   "judul": "HABIS UNTUK SEWA ALAT‼️PETANI PADI KAMPUNG MARGAMULYA EKS TRANSMIGRASI SEMANGGA 2 KABUPATEN MERAUKE",
-   "kanal": "Leksono Japa",
-   "tanggal": "2025-12-24",
-   "tanggal_kira": true,
-   "tayang": 580,
-   "durasi": 1193,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-24",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-6k3LJ-dfkyI.jpg",
-   "skor": 6.486
-  },
-  {
-   "platform": "youtube",
-   "id": "Z4oLL8MLU_A",
-   "url": "https://www.youtube.com/watch?v=Z4oLL8MLU_A",
-   "judul": "Peringati Hari Juang TNI AD 2026, Pemprov Papua Selatan Hadiri Vicon Baksos Kesehatan Di Marga Mulya",
-   "kanal": "Biro Umum Papua Selatan",
-   "tanggal": "2026-12-23",
-   "tanggal_kira": true,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-23",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-Z4oLL8MLU_A.jpg",
-   "skor": 6.475
   },
   {
    "platform": "instagram",
@@ -512,13 +486,13 @@
    "kanal": "zefan studio",
    "tanggal": "2024-12-24",
    "tanggal_kira": true,
-   "tayang": 311,
+   "tayang": 312,
    "durasi": 434,
    "rasio": "16:9",
    "ditemukan": "2026-12-15",
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-j6LGQ3EpiwM.jpg",
-   "skor": 6.17
+   "skor": 6.171
   },
   {
    "platform": "youtube",
@@ -570,6 +544,22 @@
   },
   {
    "platform": "youtube",
+   "id": "DlUvHbFk2vs",
+   "url": "https://www.youtube.com/watch?v=DlUvHbFk2vs",
+   "judul": "HENGAR VLOG #3 - WARGA MARGA MULYA - MERAUKE",
+   "kanal": "Hendrikus Ngarbingan",
+   "tanggal": "2020-12-25",
+   "tanggal_kira": true,
+   "tayang": 289,
+   "durasi": 720,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-23",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-DlUvHbFk2vs.jpg",
+   "skor": 6.142
+  },
+  {
+   "platform": "youtube",
    "id": "HrxJHBLGFEU",
    "url": "https://www.youtube.com/watch?v=HrxJHBLGFEU",
    "judul": "KARNAVAL SEMANGGA 2 MARGA MULYA, Dalam Rangka HUT RI KE 79 Tahun, MERAUKE 15 AGUSTUS 2024...",
@@ -586,19 +576,35 @@
   },
   {
    "platform": "youtube",
-   "id": "LUCH4yWc_cw",
-   "url": "https://www.youtube.com/watch?v=LUCH4yWc_cw",
-   "judul": "TPQ Al Ittihad marga mulya merauke papua",
-   "kanal": "BUNDA RAHMA",
-   "tanggal": "2021-12-25",
+   "id": "m7Zz3j95XTY",
+   "url": "https://www.youtube.com/watch?v=m7Zz3j95XTY",
+   "judul": "pacuan kuda memperingati hari kemerdekaan HUT ke 78,Kampung MARGA MULYA SEMANGGA DUA.",
+   "kanal": "Mas Blenk Makarena",
+   "tanggal": "2023-12-25",
    "tanggal_kira": true,
-   "tayang": 256,
-   "durasi": 151,
+   "tayang": 169,
+   "durasi": 353,
    "rasio": "16:9",
-   "ditemukan": "2026-12-14",
+   "ditemukan": "2026-12-24",
    "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-LUCH4yWc_cw.jpg",
-   "skor": 6.107
+   "sampul": "assets/img/video/youtube-m7Zz3j95XTY.jpg",
+   "skor": 5.987
+  },
+  {
+   "platform": "youtube",
+   "id": "XRGqKjXkVmo",
+   "url": "https://www.youtube.com/watch?v=XRGqKjXkVmo",
+   "judul": "Prakerin SMK Pertanian Kuler Di kamp. Marga Mulya - Merauke.",
+   "kanal": "Petani Milenial Merauke",
+   "tanggal": "2019-12-26",
+   "tanggal_kira": true,
+   "tayang": 110,
+   "durasi": 203,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-24",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-XRGqKjXkVmo.jpg",
+   "skor": 5.864
   }
  ]
 }
