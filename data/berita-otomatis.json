@@ -1,5 +1,5 @@
 {
-  "diperiksa": "2026-12-24",
+  "diperiksa": "2026-12-25",
   "berita": [
     {
       "tanggal": "2026-11-30",
@@ -543,17 +543,6 @@
       "otomatis": true,
       "kategori": "Kampung Merauke",
       "ditemukan": "2026-11-26"
-    },
-    {
-      "tanggal": "2026-11-24",
-      "sumber": "Viva.co.id",
-      "judul": "Warga Transmigran Diberi Pelatihan Pertanian dan Agribisnis Guna Tingkatkan Kesejahteraan",
-      "ringkas": "Pemerintah melalui Kementerian Transmigrasi terus berupaya meningkatkan kesejahteraan para warga transmigran, yang tersebar di berbagai penjuru wilayah Indonesia.",
-      "url": "https://www.viva.co.id/bisnis/1945843-warga-transmigran-diberi-pelatihan-pertanian-dan-agribisnis-guna-tingkatkan-kesejahteraan",
-      "cover": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/23/6b0443cb0d4d1-pelatihan-pertanian-dan-agrabisnis-buat-warga-transmigran_gemini_1265_711.jpg",
-      "otomatis": true,
-      "kategori": "Transmigrasi",
-      "ditemukan": "2026-11-24"
     }
   ]
 }
