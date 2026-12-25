@@ -1,5 +1,5 @@
 {
-  "diperiksa": "2026-12-25",
+  "diperiksa": "2026-12-26",
   "berita": [
     {
       "tanggal": "2026-11-30",
@@ -532,17 +532,6 @@
       "otomatis": true,
       "kategori": "Pertanian Merauke",
       "ditemukan": "2026-11-30"
-    },
-    {
-      "tanggal": "2026-11-25",
-      "sumber": "Tribunnews",
-      "judul": "Dampak Kekeringan dan Karhutla, Dompet Dhuafa Distribusikan Paket Sembako Bagi Ratusan KK di Merauke",
-      "ringkas": "Sebanyak 153 kepala keluarga (KK) di Kampung Yanggandur Kabupaten Merauke, Papua Selatan, menerima bantuan sembako dari Dompet Dhuafa.",
-      "url": "https://jabar.tribunnews.com/advertorial/1190934/dampak-kekeringan-dan-karhutla-dompet-dhuafa-distribusikan-paket-sembako-bagi-ratusan-kk-di-merauke",
-      "cover": "https://asset.tribunnews.com/_VIX7ALQBw6NLZfE6z7DNJfLNlg=/1200x675/filters:upscale():quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/jabar/foto/bank/originals/bantuan-dompet-dhuafa-untuk-karhutla-di-papua.jpg",
-      "otomatis": true,
-      "kategori": "Kampung Merauke",
-      "ditemukan": "2026-11-26"
     }
   ]
 }
