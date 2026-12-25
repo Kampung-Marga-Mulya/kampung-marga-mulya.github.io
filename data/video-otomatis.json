@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-25T04:13+09:00",
+ "diperiksa": "2026-12-25T15:56+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -149,6 +149,21 @@
    "skor": 8.527
   },
   {
+   "platform": "youtube",
+   "id": "GstSi_HcxI4",
+   "url": "https://www.youtube.com/watch?v=GstSi_HcxI4",
+   "judul": "4 Unit Kubah Menuju Masjid Yayasan “Nurul Huda” Marga Mulya, Merauke #kubahindonesia#shorts",
+   "kanal": "GunturKubahID",
+   "keterangan": "Kubah untuk Masjid Yayasan “Nurul Huda” Marga Mulya, Kampung Marga Mulya, Distrik Semangga, Kabupaten Merauke, Provinsi Papua Selatan, memasuki tahap pengiriman. Proyek ini terdiri dari 4 unit kubah, masing-masing berukuran diameter 1,1 meter × tinggi 80 cm dengan material Galvalume. Semoga proses pengiriman berjalan lancar hingga kubah tiba di lokasi dan dapat melanjutkan tahapan pembangunan beri",
+   "tanggal": "2026-09-09",
+   "durasi": 52,
+   "rasio": "9:16",
+   "ditemukan": "2026-12-20",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-GstSi_HcxI4.jpg",
+   "skor": 8.23
+  },
+  {
    "platform": "facebook",
    "id": "4170877719815068",
    "url": "https://www.facebook.com/reel/4170877719815068/",
@@ -172,22 +187,6 @@
    "rasio_sampul": 0.549,
    "sampul": "assets/img/video/facebook-1097893822796117.jpg",
    "skor": 8.092
-  },
-  {
-   "platform": "youtube",
-   "id": "Z4oLL8MLU_A",
-   "url": "https://www.youtube.com/watch?v=Z4oLL8MLU_A",
-   "judul": "Peringati Hari Juang TNI AD 2026, Pemprov Papua Selatan Hadiri Vicon Baksos Kesehatan Di Marga Mulya",
-   "kanal": "Biro Umum Papua Selatan",
-   "tanggal": "2026-12-23",
-   "tanggal_kira": true,
-   "tayang": 85,
-   "durasi": 129,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-23",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-Z4oLL8MLU_A.jpg",
-   "skor": 7.74
   },
   {
    "platform": "youtube",
@@ -275,25 +274,13 @@
    "kanal": "Leksono Japa",
    "tanggal": "2025-12-25",
    "tanggal_kira": true,
-   "tayang": 2318,
+   "tayang": 2319,
    "durasi": 933,
    "rasio": "16:9",
    "ditemukan": "2026-11-04",
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-x0s84dskmJM.jpg",
    "skor": 6.887
-  },
-  {
-   "platform": "youtube",
-   "id": "GstSi_HcxI4",
-   "url": "https://www.youtube.com/watch?v=GstSi_HcxI4",
-   "judul": "4 Unit Kubah Menuju Masjid Yayasan “Nurul Huda” Marga Mulya, Merauke #kubahindonesia#shorts",
-   "kanal": "GunturKubahID",
-   "rasio": "9:16",
-   "ditemukan": "2026-12-20",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-GstSi_HcxI4.jpg",
-   "skor": 6.741
   },
   {
    "platform": "youtube",
@@ -366,6 +353,36 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-NYrnk265P5U.jpg",
    "skor": 6.592
+  },
+  {
+   "platform": "youtube",
+   "id": "6k3LJ-dfkyI",
+   "url": "https://www.youtube.com/watch?v=6k3LJ-dfkyI",
+   "judul": "HABIS UNTUK SEWA ALAT‼️PETANI PADI KAMPUNG MARGAMULYA EKS TRANSMIGRASI SEMANGGA 2 KABUPATEN MERAUKE",
+   "kanal": "Leksono Japa",
+   "tanggal": "2025-12-25",
+   "tanggal_kira": true,
+   "tayang": 580,
+   "durasi": 1193,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-25",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-6k3LJ-dfkyI.jpg",
+   "skor": 6.486
+  },
+  {
+   "platform": "youtube",
+   "id": "Z4oLL8MLU_A",
+   "url": "https://www.youtube.com/watch?v=Z4oLL8MLU_A",
+   "judul": "Peringati Hari Juang TNI AD 2026, Pemprov Papua Selatan Hadiri Vicon Baksos Kesehatan Di Marga Mulya",
+   "kanal": "Biro Umum Papua Selatan",
+   "tanggal": "2026-12-23",
+   "tanggal_kira": true,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-23",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-Z4oLL8MLU_A.jpg",
+   "skor": 6.45
   },
   {
    "platform": "instagram",
@@ -541,22 +558,6 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-X9q_K35VCcY.jpg",
    "skor": 6.145
-  },
-  {
-   "platform": "youtube",
-   "id": "DlUvHbFk2vs",
-   "url": "https://www.youtube.com/watch?v=DlUvHbFk2vs",
-   "judul": "HENGAR VLOG #3 - WARGA MARGA MULYA - MERAUKE",
-   "kanal": "Hendrikus Ngarbingan",
-   "tanggal": "2020-12-26",
-   "tanggal_kira": true,
-   "tayang": 289,
-   "durasi": 720,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-23",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-DlUvHbFk2vs.jpg",
-   "skor": 6.142
   },
   {
    "platform": "youtube",
