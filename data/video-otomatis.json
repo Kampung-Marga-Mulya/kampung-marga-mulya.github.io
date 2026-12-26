@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-26T03:59+09:00",
+ "diperiksa": "2026-12-26T15:37+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -175,35 +175,19 @@
   },
   {
    "platform": "youtube",
-   "id": "Z4oLL8MLU_A",
-   "url": "https://www.youtube.com/watch?v=Z4oLL8MLU_A",
-   "judul": "Peringati Hari Juang TNI AD 2026, Pemprov Papua Selatan Hadiri Vicon Baksos Kesehatan Di Marga Mulya",
-   "kanal": "Biro Umum Papua Selatan",
-   "tanggal": "2026-12-23",
-   "tanggal_kira": true,
-   "tayang": 98,
-   "durasi": 129,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-23",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-Z4oLL8MLU_A.jpg",
-   "skor": 7.756
-  },
-  {
-   "platform": "youtube",
    "id": "ascjSfNf2UQ",
    "url": "https://www.youtube.com/watch?v=ascjSfNf2UQ",
    "judul": "Begini kekompakan❗️Warga Exs Transmigrasi di kampung Marga Mulya Papua Selatan",
    "kanal": "STORY AMRY",
    "tanggal": "2026-11-26",
    "tanggal_kira": true,
-   "tayang": 702,
+   "tayang": 703,
    "durasi": 740,
    "rasio": "16:9",
    "ditemukan": "2026-11-04",
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-ascjSfNf2UQ.jpg",
-   "skor": 7.734
+   "skor": 7.735
   },
   {
    "platform": "instagram",
@@ -282,6 +266,18 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-x0s84dskmJM.jpg",
    "skor": 6.887
+  },
+  {
+   "platform": "youtube",
+   "id": "GstSi_HcxI4",
+   "url": "https://www.youtube.com/watch?v=GstSi_HcxI4",
+   "judul": "4 Unit Kubah Menuju Masjid Yayasan “Nurul Huda” Marga Mulya, Merauke #kubahindonesia#shorts",
+   "kanal": "GunturKubahID",
+   "rasio": "9:16",
+   "ditemukan": "2026-12-26",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-GstSi_HcxI4.jpg",
+   "skor": 6.836
   },
   {
    "platform": "youtube",
@@ -370,6 +366,20 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-6k3LJ-dfkyI.jpg",
    "skor": 6.487
+  },
+  {
+   "platform": "youtube",
+   "id": "Z4oLL8MLU_A",
+   "url": "https://www.youtube.com/watch?v=Z4oLL8MLU_A",
+   "judul": "Peringati Hari Juang TNI AD 2026, Pemprov Papua Selatan Hadiri Vicon Baksos Kesehatan Di Marga Mulya",
+   "kanal": "Biro Umum Papua Selatan",
+   "tanggal": "2026-12-23",
+   "tanggal_kira": true,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-23",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-Z4oLL8MLU_A.jpg",
+   "skor": 6.426
   },
   {
    "platform": "instagram",
@@ -593,22 +603,6 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-m7Zz3j95XTY.jpg",
    "skor": 5.987
-  },
-  {
-   "platform": "youtube",
-   "id": "XJ42WnKHTtI",
-   "url": "https://www.youtube.com/watch?v=XJ42WnKHTtI",
-   "judul": "Pembaruan saluran air marga mulya semangga dua",
-   "kanal": "EL Marhume",
-   "tanggal": "2021-12-27",
-   "tanggal_kira": true,
-   "tayang": 94,
-   "durasi": 123,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-26",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-XJ42WnKHTtI.jpg",
-   "skor": 5.818
   }
  ]
 }
