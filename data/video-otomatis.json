@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-26T15:37+09:00",
+ "diperiksa": "2026-12-26T22:42+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -61,6 +61,21 @@
    "rasio_sampul": 1.0,
    "sampul": "assets/img/video/instagram-DdRC_44Ep9F.jpg",
    "skor": 9.992
+  },
+  {
+   "platform": "instagram",
+   "id": "DhR5N7qMThw",
+   "url": "https://www.instagram.com/reel/DhR5N7qMThw/",
+   "judul": "Peringati Hari Juang TNI AD 2026, Pemprov Papua Selatan Hadiri Vicon Baksos Kesehatan Di Kampung Marga Mulya",
+   "kanal": "pemprov_papuaselatan",
+   "keterangan": "Peringati Hari Juang TNI AD 2026, Pemprov Papua Selatan Hadiri Vicon Baksos Kesehatan Di Kampung Marga Mulya",
+   "tanggal": "2026-12-22",
+   "suka": 23,
+   "rasio": "9:16",
+   "ditemukan": "2026-12-26",
+   "rasio_sampul": 0.562,
+   "sampul": "assets/img/video/instagram-DhR5N7qMThw.jpg",
+   "skor": 9.977
   },
   {
    "platform": "instagram",
@@ -181,13 +196,13 @@
    "kanal": "STORY AMRY",
    "tanggal": "2026-11-26",
    "tanggal_kira": true,
-   "tayang": 703,
+   "tayang": 708,
    "durasi": 740,
    "rasio": "16:9",
    "ditemukan": "2026-11-04",
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-ascjSfNf2UQ.jpg",
-   "skor": 7.735
+   "skor": 7.737
   },
   {
    "platform": "instagram",
@@ -243,7 +258,7 @@
    "kanal": "Leksono Japa",
    "tanggal": "2025-12-26",
    "tanggal_kira": true,
-   "tayang": 2596,
+   "tayang": 2597,
    "durasi": 912,
    "rasio": "16:9",
    "ditemukan": "2026-11-04",
@@ -446,6 +461,22 @@
   },
   {
    "platform": "youtube",
+   "id": "synXvxbiGtc",
+   "url": "https://www.youtube.com/watch?v=synXvxbiGtc",
+   "judul": "FULL PTDM 2021 PENGERING PADI UV DRYER DI KAMP. MARGA MULYA | MERAUKE | UNIVERSITAS MUSAMUS",
+   "kanal": "LPPM UNMUS",
+   "tanggal": "2021-12-27",
+   "tanggal_kira": true,
+   "tayang": 446,
+   "durasi": 181,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-26",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-synXvxbiGtc.jpg",
+   "skor": 6.267
+  },
+  {
+   "platform": "youtube",
    "id": "-b_Jw1WIc0M",
    "url": "https://www.youtube.com/watch?v=-b_Jw1WIc0M",
    "judul": "Pengembangan potensi wisata kuliner di kampung Marga Mulya Distrik Semangga Merauke Papua",
@@ -500,7 +531,7 @@
    "kanal": "zefan studio",
    "tanggal": "2024-12-26",
    "tanggal_kira": true,
-   "tayang": 312,
+   "tayang": 313,
    "durasi": 434,
    "rasio": "16:9",
    "ditemukan": "2026-12-15",
@@ -571,38 +602,6 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-DlUvHbFk2vs.jpg",
    "skor": 6.142
-  },
-  {
-   "platform": "youtube",
-   "id": "HrxJHBLGFEU",
-   "url": "https://www.youtube.com/watch?v=HrxJHBLGFEU",
-   "judul": "KARNAVAL SEMANGGA 2 MARGA MULYA, Dalam Rangka HUT RI KE 79 Tahun, MERAUKE 15 AGUSTUS 2024...",
-   "kanal": "TUKANG PHOTO ART",
-   "tanggal": "2024-12-26",
-   "tanggal_kira": true,
-   "tayang": 282,
-   "durasi": 773,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-15",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-HrxJHBLGFEU.jpg",
-   "skor": 6.141
-  },
-  {
-   "platform": "youtube",
-   "id": "m7Zz3j95XTY",
-   "url": "https://www.youtube.com/watch?v=m7Zz3j95XTY",
-   "judul": "pacuan kuda memperingati hari kemerdekaan HUT ke 78,Kampung MARGA MULYA SEMANGGA DUA.",
-   "kanal": "Mas Blenk Makarena",
-   "tanggal": "2023-12-27",
-   "tanggal_kira": true,
-   "tayang": 169,
-   "durasi": 353,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-24",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-m7Zz3j95XTY.jpg",
-   "skor": 5.987
   }
  ]
 }
