@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-27T07:24+09:00",
+ "diperiksa": "2026-12-27T15:31+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -196,13 +196,13 @@
    "kanal": "STORY AMRY",
    "tanggal": "2026-11-27",
    "tanggal_kira": true,
-   "tayang": 712,
+   "tayang": 713,
    "durasi": 740,
    "rasio": "16:9",
    "ditemukan": "2026-11-04",
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-ascjSfNf2UQ.jpg",
-   "skor": 7.738
+   "skor": 7.739
   },
   {
    "platform": "instagram",
@@ -483,13 +483,13 @@
    "kanal": "Andi Lala Official",
    "tanggal": "2024-12-27",
    "tanggal_kira": true,
-   "tayang": 325,
+   "tayang": 326,
    "durasi": 873,
    "rasio": "16:9",
    "ditemukan": "2026-11-04",
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-SHFdYQuMhsw.jpg",
-   "skor": 6.182
+   "skor": 6.183
   },
   {
    "platform": "youtube",
