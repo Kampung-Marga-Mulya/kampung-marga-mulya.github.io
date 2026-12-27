@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-27T15:31+09:00",
+ "diperiksa": "2026-12-27T22:57+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -196,13 +196,13 @@
    "kanal": "STORY AMRY",
    "tanggal": "2026-11-27",
    "tanggal_kira": true,
-   "tayang": 713,
+   "tayang": 716,
    "durasi": 740,
    "rasio": "16:9",
    "ditemukan": "2026-11-04",
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-ascjSfNf2UQ.jpg",
-   "skor": 7.739
+   "skor": 7.74
   },
   {
    "platform": "instagram",
@@ -365,22 +365,6 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-NYrnk265P5U.jpg",
    "skor": 6.592
-  },
-  {
-   "platform": "youtube",
-   "id": "6k3LJ-dfkyI",
-   "url": "https://www.youtube.com/watch?v=6k3LJ-dfkyI",
-   "judul": "HABIS UNTUK SEWA ALAT‼️PETANI PADI KAMPUNG MARGAMULYA EKS TRANSMIGRASI SEMANGGA 2 KABUPATEN MERAUKE",
-   "kanal": "Leksono Japa",
-   "tanggal": "2025-12-27",
-   "tanggal_kira": true,
-   "tayang": 582,
-   "durasi": 1193,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-25",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-6k3LJ-dfkyI.jpg",
-   "skor": 6.487
   },
   {
    "platform": "youtube",
@@ -602,6 +586,22 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-HrxJHBLGFEU.jpg",
    "skor": 6.141
+  },
+  {
+   "platform": "youtube",
+   "id": "LUCH4yWc_cw",
+   "url": "https://www.youtube.com/watch?v=LUCH4yWc_cw",
+   "judul": "TPQ Al Ittihad marga mulya merauke papua",
+   "kanal": "BUNDA RAHMA",
+   "tanggal": "2021-12-28",
+   "tanggal_kira": true,
+   "tayang": 256,
+   "durasi": 151,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-27",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-LUCH4yWc_cw.jpg",
+   "skor": 6.107
   }
  ]
 }
