@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-29T07:57+09:00",
+ "diperiksa": "2026-12-29T16:39+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -70,12 +70,12 @@
    "kanal": "pemprov_papuaselatan",
    "keterangan": "Peringati Hari Juang TNI AD 2026, Pemprov Papua Selatan Hadiri Vicon Baksos Kesehatan Di Kampung Marga Mulya",
    "tanggal": "2026-12-22",
-   "suka": 23,
+   "suka": 24,
    "rasio": "9:16",
    "ditemukan": "2026-12-26",
    "rasio_sampul": 0.562,
    "sampul": "assets/img/video/instagram-DhR5N7qMThw.jpg",
-   "skor": 9.906
+   "skor": 9.918
   },
   {
    "platform": "instagram",
@@ -164,21 +164,6 @@
    "skor": 8.477
   },
   {
-   "platform": "youtube",
-   "id": "GstSi_HcxI4",
-   "url": "https://www.youtube.com/watch?v=GstSi_HcxI4",
-   "judul": "4 Unit Kubah Menuju Masjid Yayasan “Nurul Huda” Marga Mulya, Merauke #kubahindonesia#shorts",
-   "kanal": "GunturKubahID",
-   "keterangan": "Kubah untuk Masjid Yayasan “Nurul Huda” Marga Mulya, Kampung Marga Mulya, Distrik Semangga, Kabupaten Merauke, Provinsi Papua Selatan, memasuki tahap pengiriman. Proyek ini terdiri dari 4 unit kubah, masing-masing berukuran diameter 1,1 meter × tinggi 80 cm dengan material Galvalume. Semoga proses pengiriman berjalan lancar hingga kubah tiba di lokasi dan dapat melanjutkan tahapan pembangunan beri",
-   "tanggal": "2026-09-09",
-   "durasi": 52,
-   "rasio": "9:16",
-   "ditemukan": "2026-12-26",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-GstSi_HcxI4.jpg",
-   "skor": 8.19
-  },
-  {
    "platform": "facebook",
    "id": "4170877719815068",
    "url": "https://www.facebook.com/reel/4170877719815068/",
@@ -211,7 +196,7 @@
    "kanal": "STORY AMRY",
    "tanggal": "2026-10-30",
    "tanggal_kira": true,
-   "tayang": 720,
+   "tayang": 721,
    "durasi": 740,
    "rasio": "16:9",
    "ditemukan": "2026-11-04",
@@ -296,6 +281,18 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-x0s84dskmJM.jpg",
    "skor": 6.887
+  },
+  {
+   "platform": "youtube",
+   "id": "kfqEWqrPOLc",
+   "url": "https://www.youtube.com/watch?v=kfqEWqrPOLc",
+   "judul": "KREASI TARI JARANAN KRIDA BUDAYA MARGA MULYA MERAUKE",
+   "kanal": "MERAUKE MIX CHANNEL",
+   "rasio": "9:16",
+   "ditemukan": "2026-12-29",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-kfqEWqrPOLc.jpg",
+   "skor": 6.836
   },
   {
    "platform": "youtube",
@@ -564,22 +561,6 @@
   },
   {
    "platform": "youtube",
-   "id": "LUCH4yWc_cw",
-   "url": "https://www.youtube.com/watch?v=LUCH4yWc_cw",
-   "judul": "TPQ Al Ittihad marga mulya merauke papua",
-   "kanal": "BUNDA RAHMA",
-   "tanggal": "2021-12-30",
-   "tanggal_kira": true,
-   "tayang": 256,
-   "durasi": 151,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-27",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-LUCH4yWc_cw.jpg",
-   "skor": 6.107
-  },
-  {
-   "platform": "youtube",
    "id": "bDjz-3gVRMI",
    "url": "https://www.youtube.com/watch?v=bDjz-3gVRMI",
    "judul": "PENINJAUAN KDKMP OLEH ITJEN TNI DAN PT APN DI KAMPUNG MARGA MULYA MERAUKE",
@@ -609,6 +590,22 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-m7Zz3j95XTY.jpg",
    "skor": 5.987
+  },
+  {
+   "platform": "youtube",
+   "id": "XRGqKjXkVmo",
+   "url": "https://www.youtube.com/watch?v=XRGqKjXkVmo",
+   "judul": "Prakerin SMK Pertanian Kuler Di kamp. Marga Mulya - Merauke.",
+   "kanal": "Petani Milenial Merauke",
+   "tanggal": "2019-12-31",
+   "tanggal_kira": true,
+   "tayang": 110,
+   "durasi": 203,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-29",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-XRGqKjXkVmo.jpg",
+   "skor": 5.864
   }
  ]
 }
