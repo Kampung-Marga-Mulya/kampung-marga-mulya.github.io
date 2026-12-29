@@ -1,5 +1,5 @@
 {
-  "diperiksa": "2026-12-29",
+  "diperiksa": "2026-12-30",
   "berita": [
     {
       "tanggal": "2026-11-30",
@@ -314,6 +314,17 @@
   ],
   "terkait": [
     {
+      "tanggal": "2026-12-29",
+      "sumber": "Kompas TV",
+      "judul": "Jelang Tahun Baru, Harga Cabai Rawit di Manado Tembus Rp180 Ribu per Kg | SAPA SIANG",
+      "ringkas": "Harga cabai rawit di Manado menembus Rp180 ribu per kilogram, sementara harga beras di Merauke mencapai Rp20 ribu per kilogram.",
+      "url": "https://www.kompas.tv/ekonomi/710405/jelang-tahun-baru-harga-cabai-rawit-di-manado-tembus-rp180-ribu-per-kg-sapa-siang",
+      "cover": "https://media-origin.kompas.tv/library/image/thumbnail/3/AI__3_641798536281.a_1256_753.jpg",
+      "otomatis": true,
+      "kategori": "Harga pangan",
+      "ditemukan": "2026-12-30"
+    },
+    {
       "tanggal": "2026-12-28",
       "sumber": "Kompasiana",
       "judul": "Harga Beras di Merauke Melonjak Rp20.000 /Kg, KNPI PapSel Desak PEMDA",
@@ -554,17 +565,6 @@
       "otomatis": true,
       "kategori": "Harga pangan",
       "ditemukan": "2026-12-18"
-    },
-    {
-      "tanggal": "2026-11-29",
-      "sumber": "kumparan",
-      "judul": "Amran Bicara soal Haji Isam hingga Cetak Sawah di Merauke",
-      "ringkas": "Menteri Pertanian, Andi Amran Sulaiman, kembali buka suara mengenai hubungannya dengan pengusaha Haji Isam yang belakangan menjadi sorotan publik. #bisnisupdate #update…",
-      "url": "https://kumparan.com/kumparanbisnis/amran-bicara-soal-haji-isam-hingga-cetak-sawah-di-merauke-28fUq5vXpgF",
-      "cover": "https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_640,h_336/g_south,l_og_kumparan_zscykb/co_rgb:ffffff,g_south_west,l_text:Heebo_20_bold:Konten%20Redaksi%20kumparan%0DkumparanBISNIS,x_140,y_26/v1634025439/01jbr0gc8x1drp95v26thcqah8.jpg",
-      "otomatis": true,
-      "kategori": "Pertanian Merauke",
-      "ditemukan": "2026-11-30"
     }
   ]
 }
