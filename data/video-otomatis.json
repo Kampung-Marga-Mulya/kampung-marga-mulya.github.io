@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-31T04:53+09:00",
+ "diperiksa": "2026-12-31T16:18+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -274,7 +274,7 @@
    "kanal": "Leksono Japa",
    "tanggal": "2025-12-31",
    "tanggal_kira": true,
-   "tayang": 2321,
+   "tayang": 2322,
    "durasi": 933,
    "rasio": "16:9",
    "ditemukan": "2026-11-04",
@@ -365,22 +365,6 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-NYrnk265P5U.jpg",
    "skor": 6.592
-  },
-  {
-   "platform": "youtube",
-   "id": "6k3LJ-dfkyI",
-   "url": "https://www.youtube.com/watch?v=6k3LJ-dfkyI",
-   "judul": "HABIS UNTUK SEWA ALAT‼️PETANI PADI KAMPUNG MARGAMULYA EKS TRANSMIGRASI SEMANGGA 2 KABUPATEN MERAUKE",
-   "kanal": "Leksono Japa",
-   "tanggal": "2025-12-31",
-   "tanggal_kira": true,
-   "tayang": 582,
-   "durasi": 1193,
-   "rasio": "16:9",
-   "ditemukan": "2026-12-31",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-6k3LJ-dfkyI.jpg",
-   "skor": 6.487
   },
   {
    "platform": "youtube",
@@ -602,6 +586,22 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-LUCH4yWc_cw.jpg",
    "skor": 6.107
+  },
+  {
+   "platform": "youtube",
+   "id": "bDjz-3gVRMI",
+   "url": "https://www.youtube.com/watch?v=bDjz-3gVRMI",
+   "judul": "PENINJAUAN KDKMP OLEH ITJEN TNI DAN PT APN DI KAMPUNG MARGA MULYA MERAUKE",
+   "kanal": "Kodim 1707 Merauke",
+   "tanggal": "2026-05-05",
+   "tanggal_kira": true,
+   "tayang": 51,
+   "durasi": 110,
+   "rasio": "16:9",
+   "ditemukan": "2026-12-31",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-bDjz-3gVRMI.jpg",
+   "skor": 6.05
   }
  ]
 }
