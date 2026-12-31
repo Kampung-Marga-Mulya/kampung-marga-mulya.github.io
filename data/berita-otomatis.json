@@ -1,5 +1,5 @@
 {
-  "diperiksa": "2026-12-31",
+  "diperiksa": "2027-01-01",
   "berita": [
     {
       "tanggal": "2026-11-30",
@@ -543,17 +543,6 @@
       "otomatis": true,
       "kategori": "Pertanian Merauke",
       "ditemukan": "2026-12-04"
-    },
-    {
-      "tanggal": "2026-12-01",
-      "sumber": "ANTARA",
-      "judul": "IPB targetkan Kawasan Transmigrasi Salor jadi sentra benih padi unggul",
-      "ringkas": "IPB University menargetkan pengembangan sentra benih padi unggul mandiri di Kawasan Transmigrasi Salor, Kabupaten Merauke, Papua Selatan, melalui pengujian ...",
-      "url": "https://www.antaranews.com/berita/5891647/ipb-targetkan-kawasan-transmigrasi-salor-jadi-sentra-benih-padi-unggul",
-      "cover": "https://img.antaranews.com/cache/1200x800/2026/12/01/1000234364.jpg",
-      "otomatis": true,
-      "kategori": "Transmigrasi",
-      "ditemukan": "2026-12-02"
     }
   ]
 }
