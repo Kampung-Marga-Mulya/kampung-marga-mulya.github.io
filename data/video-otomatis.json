@@ -1,5 +1,5 @@
 {
- "diperiksa": "2027-01-01T05:12+09:00",
+ "diperiksa": "2027-01-01T16:37+09:00",
  "catatan": "Dibuat otomatis oleh scripts/update_video.py. Jangan disunting manual; gunakan video.pilihan di assets/js/data.js atau data/video-abaikan.json.",
  "video": [
   {
@@ -100,12 +100,12 @@
    "kanal": "info_kejadian_merauke",
    "keterangan": "Seorang pria dari Kampung Marga Mulya, Distrik Semangga, Merauke, pulang dari hutan dengan babi di punggungnya dan kuda menyusul di belakang. Bukan sekadar berburu, ini tentang harga diri, kejantanan, dan hubungan yang dalam dengan alam. Di sini, menjadi laki-laki artinya tahu jalan pulang sambil membawa bukti perjuangan. #PapuaSelatan #Merauke #AnakKampung #TradisiPapua #HutanAdalahGuru #MargaMul",
    "tanggal": "2025-05-05",
-   "suka": 3488,
+   "suka": 3486,
    "rasio": "9:16",
    "ditemukan": "2026-11-06",
    "rasio_sampul": 0.562,
    "sampul": "assets/img/video/instagram-DJTG2lNv9EP.jpg",
-   "skor": 9.548
+   "skor": 9.547
   },
   {
    "platform": "instagram",
@@ -162,6 +162,21 @@
    "rasio_sampul": 0.563,
    "sampul": "assets/img/video/facebook-1021361486911765.jpg",
    "skor": 8.441
+  },
+  {
+   "platform": "youtube",
+   "id": "GstSi_HcxI4",
+   "url": "https://www.youtube.com/watch?v=GstSi_HcxI4",
+   "judul": "4 Unit Kubah Menuju Masjid Yayasan “Nurul Huda” Marga Mulya, Merauke #kubahindonesia#shorts",
+   "kanal": "GunturKubahID",
+   "keterangan": "Kubah untuk Masjid Yayasan “Nurul Huda” Marga Mulya, Kampung Marga Mulya, Distrik Semangga, Kabupaten Merauke, Provinsi Papua Selatan, memasuki tahap pengiriman. Proyek ini terdiri dari 4 unit kubah, masing-masing berukuran diameter 1,1 meter × tinggi 80 cm dengan material Galvalume. Semoga proses pengiriman berjalan lancar hingga kubah tiba di lokasi dan dapat melanjutkan tahapan pembangunan beri",
+   "tanggal": "2026-09-09",
+   "durasi": 52,
+   "rasio": "9:16",
+   "ditemukan": "2026-12-30",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-GstSi_HcxI4.jpg",
+   "skor": 8.16
   },
   {
    "platform": "facebook",
@@ -284,30 +299,6 @@
   },
   {
    "platform": "youtube",
-   "id": "GstSi_HcxI4",
-   "url": "https://www.youtube.com/watch?v=GstSi_HcxI4",
-   "judul": "4 Unit Kubah Menuju Masjid Yayasan “Nurul Huda” Marga Mulya, Merauke #kubahindonesia#shorts",
-   "kanal": "GunturKubahID",
-   "rasio": "9:16",
-   "ditemukan": "2026-12-30",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-GstSi_HcxI4.jpg",
-   "skor": 6.798
-  },
-  {
-   "platform": "youtube",
-   "id": "xH1UZn6oYB4",
-   "url": "https://www.youtube.com/watch?v=xH1UZn6oYB4",
-   "judul": "detik detik keberangkatan untuk mengikuti karnaval di kampung marga mulya semangga 2 #shorts",
-   "kanal": "TIYO DRTX",
-   "rasio": "9:16",
-   "ditemukan": "2026-12-30",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-xH1UZn6oYB4.jpg",
-   "skor": 6.798
-  },
-  {
-   "platform": "youtube",
    "id": "kfqEWqrPOLc",
    "url": "https://www.youtube.com/watch?v=kfqEWqrPOLc",
    "judul": "KREASI TARI JARANAN KRIDA BUDAYA MARGA MULYA MERAUKE",
@@ -365,22 +356,6 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-NYrnk265P5U.jpg",
    "skor": 6.592
-  },
-  {
-   "platform": "youtube",
-   "id": "6k3LJ-dfkyI",
-   "url": "https://www.youtube.com/watch?v=6k3LJ-dfkyI",
-   "judul": "HABIS UNTUK SEWA ALAT‼️PETANI PADI KAMPUNG MARGAMULYA EKS TRANSMIGRASI SEMANGGA 2 KABUPATEN MERAUKE",
-   "kanal": "Leksono Japa",
-   "tanggal": "2026-01-01",
-   "tanggal_kira": true,
-   "tayang": 582,
-   "durasi": 1193,
-   "rasio": "16:9",
-   "ditemukan": "2027-01-01",
-   "rasio_sampul": 1.333,
-   "sampul": "assets/img/video/youtube-6k3LJ-dfkyI.jpg",
-   "skor": 6.487
   },
   {
    "platform": "youtube",
@@ -602,6 +577,38 @@
    "rasio_sampul": 1.333,
    "sampul": "assets/img/video/youtube-bDjz-3gVRMI.jpg",
    "skor": 6.05
+  },
+  {
+   "platform": "youtube",
+   "id": "m7Zz3j95XTY",
+   "url": "https://www.youtube.com/watch?v=m7Zz3j95XTY",
+   "judul": "pacuan kuda memperingati hari kemerdekaan HUT ke 78,Kampung MARGA MULYA SEMANGGA DUA.",
+   "kanal": "Mas Blenk Makarena",
+   "tanggal": "2024-01-02",
+   "tanggal_kira": true,
+   "tayang": 169,
+   "durasi": 353,
+   "rasio": "16:9",
+   "ditemukan": "2027-01-01",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-m7Zz3j95XTY.jpg",
+   "skor": 5.987
+  },
+  {
+   "platform": "youtube",
+   "id": "XRGqKjXkVmo",
+   "url": "https://www.youtube.com/watch?v=XRGqKjXkVmo",
+   "judul": "Prakerin SMK Pertanian Kuler Di kamp. Marga Mulya - Merauke.",
+   "kanal": "Petani Milenial Merauke",
+   "tanggal": "2020-01-03",
+   "tanggal_kira": true,
+   "tayang": 110,
+   "durasi": 203,
+   "rasio": "16:9",
+   "ditemukan": "2027-01-01",
+   "rasio_sampul": 1.333,
+   "sampul": "assets/img/video/youtube-XRGqKjXkVmo.jpg",
+   "skor": 5.864
   }
  ]
 }
