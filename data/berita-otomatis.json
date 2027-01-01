@@ -1,5 +1,5 @@
 {
-  "diperiksa": "2027-01-01",
+  "diperiksa": "2027-01-02",
   "berita": [
     {
       "tanggal": "2026-11-30",
@@ -324,6 +324,17 @@
     }
   ],
   "terkait": [
+    {
+      "tanggal": "2027-01-01",
+      "sumber": "Metro TV News",
+      "judul": "Pupuk Subsidi Mulai Disalurkan 1 Januari 2027 di Tiga Zona Waktu",
+      "ringkas": "Pupuk Indonesia menyiapkan stok pupuk 1,9 juta ton pada awal 2027.",
+      "url": "https://www.metrotvnews.com/read/bmRCXEd4-pupuk-subsidi-mulai-disalurkan-1-januari-2027-di-tiga-zona-waktu",
+      "cover": "https://cdn25.metrotvnews.com/dynamic/content/2027/01/01/bmRCXEd4/a_6b379b18c1b22.jpg?w=1024",
+      "otomatis": true,
+      "kategori": "Semangga",
+      "ditemukan": "2027-01-02"
+    },
     {
       "tanggal": "2026-12-29",
       "sumber": "Kompas TV",
